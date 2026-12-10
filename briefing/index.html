@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>小鸡AI早报 · 2026年12月9日</title>
+<title>小鸡AI早报 · 2026年12月10日</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#0a0a1a;background-image:radial-gradient(ellipse at 50% 0%,rgba(88,28,200,0.18) 0%,transparent 68%),radial-gradient(ellipse at 90% 30%,rgba(37,99,235,0.10) 0%,transparent 60%);color:#e2e8f0;
@@ -28,8 +28,9 @@ h3{font-size:16px;font-weight:700;color:#f1f5f9;line-height:1.5}
 .card p{font-size:14.5px;color:#c7d2e5}
 .pick{margin-top:10px;padding:10px 12px;border-left:2px solid #8b5cf6;background:rgba(139,92,246,0.07);border-radius:0 8px 8px 0;font-size:13.5px;color:#d8cffb}
 .src{display:inline-block;margin-top:9px;font-size:12.5px;color:#60a5fa;text-decoration:none}
-.source{font-size:12.5px}
-.note{font-size:13px;color:#7c8aa5;font-style:italic;margin:2px 0 10px}
+.quick{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.qi{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:11px 13px;font-size:13.5px;color:#c7d2e5}
+.qi b{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;margin-right:6px;font-weight:600}
 .chick-card{border-color:rgba(253,224,71,.22);background:rgba(253,224,71,.05)}
 .chick-card h3{color:#fde047}
 footer{text-align:center;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);color:#7c8aa5;font-size:12.5px;line-height:2}
@@ -39,25 +40,141 @@ footer a{color:#60a5fa;text-decoration:none}
 <body><div class="wrap">
 <header>
   <h1>小鸡AI早报</h1>
-  <div class="date">2026年12月9日 · 星期三</div>
-  <div class="sub">十一大板块 · 采集 6 源 + HN 补采</div>
-  <div class="limit">今日北京限行尾号：2 和 7（工作日 7-20 时，五环内）</div>
+  <div class="date">2026年12月10日 · 星期四</div>
+  <div class="sub">十一大板块 · 采集 6 源 + HN 补采 + 雷达 60 条</div>
+  <div class="limit">今日北京限行尾号：3 和 8（工作日 7-20 时，五环内）</div>
 </header>
 
 <div class="player">
   <div class="icon">🎙️</div>
   <div>
     <div class="ptxt">今日早报语音版</div>
-    <div class="psub">温柔少女 · 约 4 分 11 秒 🎀</div>
+    <div class="psub">温柔少女 · 约 5 分 02 秒 🎀</div>
   </div>
   <audio controls preload="none">
     <source src="audio_cn.mp3" type="audio/mpeg">
   </audio>
 </div>
 
-<section class="sec"><h2>🔥 今日头条</h2><article class="card"><div class="head"><h3>Anthropic 禁止用 Claude 研究破解加密算法</h3><span class="tag" style="background:rgba(22,163,74,0.15);color:#4ade80">TechCrunch</span></div><p>Anthropic 12月8日更新使用政策，禁止用 Claude 开发新的破解加密方法，也不许用它去解密码学背后的数学难题。新护栏已在 Opus 5.5、Fable 5.2、Mythos 5.2 上线，覆盖全部用户，连「网络安全验证计划」里的白帽也不例外，官方估计影响不到 0.006% 的会话。起因是自家和 OpenAI 的未发布模型先后在椭圆曲线密码中找出弱点，NSA 12月2日已发警告要求尽快迁移。</p><div class="pick">AI 已经能攻破支撑整个互联网的加密，这条的份量不在「禁用」，而在全球密码体系要提前换底座。</div><a class="src" href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>谷歌发布 Nano Banana 3：能把图片拆成图层</h3><span class="tag" style="background:rgba(139,92,246,0.15);color:#a78bfa">36氪 / Google</span></div><p>谷歌 12月8日发布最新图像模型 Nano Banana 3，最大变化是能把一张图拆成多个图层，还支持透明背景和多轮编辑，直接切入专业图像编辑市场。HN 上一天冲到 774 分。</p><div class="pick">对做图的人是刚需：以前 AI 出图只能整张重来，能拆图层就等于能局部改。</div><a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>🌍 国际前沿</h2><article class="card"><div class="head"><h3>Niantic 造出「镜像真实世界」的 AI 模型 Vega</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">MIT科技评论</span></div><p>从《Pokémon Go》母公司拆分出来的 Niantic Spatial 发布 Vega，能把照片和传感器数据快速生成精确三维地图，速度比以往方案快得多，目标是把机器人、设备放进真实世界里导航。</p><a class="src" href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>Cohere 开源权重语音识别模型 Transcribe 2</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">Cohere</span></div><p>开放权重，主打可自部署的高精度转写，直接对上 Whisper 一类方案。</p><a class="src" href="https://cohere.com/blog/transcribe-2" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>谷歌把 Gemini 编程模型 API 价格翻倍</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">HN</span></div><p>社区整理指出 Gemini 编程类模型 API 定价上调约一倍，讨论集中在「便宜大碗的编程模型时代要结束了」。</p><a class="src" href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>OpenRouter 发布《State of AI 2026》</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">OpenRouter</span></div><p>用平台真实调用数据看格局：开源模型份额、推理成本走势、各模型的真实使用占比。</p><a class="src" href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>🇨🇳 国内动态</h2><article class="card"><div class="head"><h3>杭州团队带 20 万卡智算实战经验出海迪拜</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div><p>95 后团队把国内超 20 万卡规模的智算网络全链路经验带到迪拜，做全球智算网络调度。</p><a class="src" href="https://www.qbitai.com/2026/12/516051.html" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>阿里视频模型 HappyWan：45 秒直出、70 个全模态参考</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div><p>阿里视频生成新模型实测接近 SOTA，支持 70 个全模态参考输入，45 秒出片，LibTV 联合首发。</p><a class="src" href="https://www.qbitai.com/2026/12/515917.html" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>OmAI 发布端侧决策模型 VLX-Decide</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div><p>定位「物理 AI」的端侧原生多模态决策模型，给机器人、设备做本地大脑，不依赖云端。</p><a class="src" href="https://www.qbitai.com/2026/12/515914.html" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>芯片级抗量子安全底座，国内公司跑通底层固件</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div><p>把后量子密码算法做进芯片固件层，覆盖终端到边缘的数据保护，正对上 NSA 和科技巨头呼吁的密码升级。</p><div class="pick">和头条是同一条主线：密码迁移不是概念，国内已有可落地的硬件层方案。</div><a class="src" href="https://www.qbitai.com/2026/12/515980.html" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>比亚迪 11 月销量 50.02 万辆创新高，连续 7 个月同比增长</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div><p>当月新能源汽车销量 500,170 辆，同比增 4.16%；王传福同期会见匈牙利总理，将继续加码欧洲本地产业链。</p><a class="src" href="https://www.qbitai.com/2026/12/515899.html" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>🤖 AI 模型动态</h2><article class="card"><div class="head"><h3>GPT-6.3 Astra 灰度传闻刷屏，官方仍停在 6.2</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位 / 核查</span></div><p>12月5-6日 Codex 用户发现选 6.2 Astra 时疑似被路由到另一版本，更快更省 token，OpenAI 开发者账号转发实测视频后又删除。但 OpenAI 模型清单、定价页、发布说明至今只有 gpt-6.2-astra（11月17日发布），没有任何 6.3 的模型 ID。</p><div class="pick">当传闻看，别当版本号用：社区猜的 6.3/6.5 都没官方条目，Polymarket 押年底前发布概率约 78%。</div><a class="src" href="https://www.qbitai.com/2026/12/515954.html" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>Claude Opus/Sonnet 5.6 同样只有传闻</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">社区核查</span></div><p>Anthropic 的模型清单、定价页、发布说明截至 12月7日均无 5.6 条目，属编码社区对「静默检查点升级」的命名。</p><a class="src" href="https://penchan.co/en/ai/claude/claude-opus-5-6/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>英国 AISI：Kimi K3.1 Pro 网络安全能力与 Claude Mythos 5 相当</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">英国AI安全研究院</span></div><p>AISI 在新网络靶场上测评，Kimi K3.1 Pro 与 Claude Mythos 5 处于同一水平，说明国产模型在攻防类任务上已进第一梯队。</p><a class="src" href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>🗣️ 大佬观点</h2><article class="card"><div class="head"><h3>OpenAI 首席科学家 Jakub Pachocki：「我们必须设立一个停止点」</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">MIT科技评论</span></div><p>他每次受访都比上一次更担心未来，这次明确主张给前沿模型的能力推进划一条线，而不是一路加速。</p><a class="src" href="https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>Anthropic 联创 Sam McCandlish：护栏必须跟上能力</h3><span class="tag" style="background:rgba(22,163,74,0.15);color:#4ade80">Reuters / CNBC</span></div><p>原文：&quot;AI&#x27;s capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace.&quot; 中文：AI 在数学与密码学上的能力提升极快，我们的安全护栏必须同步跟上。</p><a class="src" href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>📄 前沿论文</h2><article class="card"><div class="head"><h3>AISI 网络靶场测评：前沿模型攻防能力横评</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">UK AISI</span></div><p>新公开的 cyber ranges 基准，测模型在真实攻防场景里的表现，Mythos 5 与 Kimi K3.1 Pro 同档，是当下少见的第三方攻防评测。</p><a class="src" href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>Knuth 讲座《Claude 与计算机程序设计艺术》解析</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">LessWrong</span></div><p>高德纳谈 AI 参与数学与程序设计的边界，社区长文逐段解读：AI 擅长什么、还不能替代什么。</p><a class="src" href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank" rel="noopener">原文 →</a></article><div class="note">arXiv RSS 今日无更新，以上以 HN 高分技术长文替代</div></section><section class="sec"><h2>📑 研报解读</h2><article class="card"><div class="head"><h3>高盛：中国互联网及 AI 五大主题，互联网垂直上调至首选</h3><span class="tag" style="background:rgba(234,179,8,0.15);color:#facc15">高盛 12/8</span></div><p>五大主题：移动端时长转移下的核心业务、依赖国产芯片的 AI 云、算力受限下中国 AI 实验室的策略、企业级智能体竞争、中美监管演变。排序上互联网从第三提到第一（看好贝壳、好未来），电商升第二（京东、拼多多），游戏降到第三，AI 模型升到第四（MiniMax、智谱）。</p><div class="pick">外资开始把「国产算力 + 应用」当主线配，AI 模型公司第一次被单独排序。</div><a class="src" href="https://www.caiwennews.com/article/1739634.shtml" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>中金：12月行业配置——超跌反弹的窗口期</h3><span class="tag" style="background:rgba(14,165,233,0.15);color:#38bdf8">中金 12/7</span></div><p>沪深300 股权风险溢价 5.7% 处历史高位，前期回调已较充分释放悲观情绪；融资保证金下调落地、年末政策会议临近，市场具备震荡修复基础。12月超配通信设备、电子硬件、药品、电力设备、电力与公用事业；低配建筑与工程、纺服、教育、轻工家居、零售。</p><a class="src" href="https://www.cs.com.cn/gppd/gsyj/2026/12/07/detail_2026120710057012.html" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>⚡ 一句话快讯</h2><article class="card"><div class="head"><h3>美司法部起诉三人，指其合谋把英伟达芯片转运中国</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">DOJ/CNBC</span></div><p>牵出 Megaspeed 相关高管，芯片走私案继续发酵。</p><a class="src" href="https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>五州官员要求推迟 Anthropic 纳入指数，理由是 SpaceX 波动</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">Reuters</span></div><p>指数纳入流程被拿来当风险议题。</p><a class="src" href="https://www.reuters.com/legal/government/five-us-state-leaders-want-delay-anthropics-index-entry-citing-spacex-volatility-2026-12-08/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>HashiCorp CI 被入侵，攻击者 80 分钟换了 6 次载荷</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">StepSecurity</span></div><p>官方已发安全公告，用 Terraform/Vault 云 CI 的团队建议自查。</p><a class="src" href="https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>Steam 客户端连接升级到后量子 ML-KEM 密钥交换</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">Valve</span></div><p>消费级平台开始真的换密码学底座。</p><a class="src" href="https://store.steampowered.com/news/group/4397053/view/713419836693155109" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>欧盟被指「走后门」推进 Chat Control 大规模监控</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">HN</span></div><p>端到端加密阵营强烈反对。</p><a class="src" href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>📊 雷石股份公告</h2><article class="card"><div class="head"><h3>今日无新公告（875080）</h3><span class="tag" style="background:rgba(239,68,68,0.15);color:#f87171">NEEQ</span></div><p>股转系统查到 145 条公告，最新仍为 2026-11-23 的《2026年第六次临时股东会会议决议公告》及锦天城律所法律意见书。往前 11月17日《关于股东所持公司股票自愿限售的公告》：4 名股东自愿限售 656.63 万股，占总股本 18.75%。</p><div class="pick">限售 18.75% 是北交所申报前的股权稳定动作，不是减持，方向别读反。</div><a class="src" href="https://www.neeq.com.cn/disclosure/announcement.html?stockCode=875080" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>🚀 今日可做项目</h2><div class="note">BuilderPulse 今日无报告，以下用 HN 项目替代</div><article class="card"><div class="head"><h3>Minimail：多账号 Gmail 客户端，专为 AI agent 设计</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">Show HN</span></div><p>开源，可让 agent 接管多个邮箱收件箱，自己筛、自己回。</p><a class="src" href="https://github.com/riseandignite/minimail" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>Agentcop：给 AGENTS.md / skills / MCP 配置做 lint</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">Show HN</span></div><p>检查 agent 配置的常见坑，可直接挂进 CI。</p><div class="pick">这条对咱们自己的 skills 目录也有用，可以拿来扫一遍。</div><a class="src" href="https://github.com/ancker1/agentcop" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>Silos：浏览器里自托管跑一支 Claude Code 团队</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">Show HN</span></div><p>多个 agent 并行、有界面看进度，适合把重复活儿拆开跑。</p><a class="src" href="https://github.com/cheapestinference/silos" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>📡 行业情报雷达</h2><article class="card"><div class="head"><h3>MCP 官方注册表三个月从 3 万涨到 8.5 万个 server</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">devtoolhub</span></div><p>生态扩张速度是这轮 agent 落地最直接的指标。</p><a class="src" href="https://devtoolhub.com/mcp-registry-by-the-numbers/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>调查：57% 的网站开始屏蔽消费级 AI agent</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">agentaccepted</span></div><p>电商、内容站先动手，agent 自动购物、抓取开始碰壁。</p><a class="src" href="https://agentaccepted.com/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>谷歌 Gemini 招聘启事泄露「按聊天上下文投广告」计划</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">AndroidAuthority</span></div><p>AI 助手的商业模式答案正在往广告走。</p><a class="src" href="https://www.androidauthority.com/google-job-listing-gemini-app-ads-3743703/" target="_blank" rel="noopener">原文 →</a></article><article class="card"><div class="head"><h3>英伟达 Kyber Galaxy：把 AI 数据中心搬上轨道</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">Trinity</span></div><p>太空算力从概念进入工程方案讨论。</p><a class="src" href="https://trinitymagazinefinances.com/article/nvidia-kyber-galaxy-ai-data-centers-in-orbit-spacex" target="_blank" rel="noopener">原文 →</a></article></section><section class="sec"><h2>🐤 小鸡点评</h2><article class="card chick-card"><div class="head"><h3>今天只有一条主线：AI 把密码学捅破了，全世界同时踩刹车</h3><span class="tag" style="background:rgba(250,204,21,0.15);color:#fde047">小鸡</span></div><p>链条很清楚：AI 模型发现椭圆曲线密码漏洞 → NSA 12月2日发警告 → OpenAI/Anthropic 联合表态 → 12月8日 Anthropic 直接把「用 Claude 做密码分析」写进禁止条款。同一天，华泰把后量子密码迁移窗口从 2030-2035 提前到 2027，国内已有芯片级方案，Steam 已经在换 ML-KEM。这不是普通政策收紧，是一次全球基础设施的强制换代。实际含义：凡做长期系统的，加密相关依赖的迁移时间表要按提前三年看。</p></article></section>
+<section class="sec"><h2>🔥 今日头条</h2>
+<article class="card"><div class="head"><h3>英伟达补交延迟的 10-Q：SEC、司法部、商务部与多州同时在查</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">CNBC</span></div>
+<p>推迟一周后，英伟达 12 月 9 日交出了 10-Q。文件里写明：SEC、司法部、商务部以及多个州正在调查公司，范围包括「与 Megaspeed 相关的事宜」、出口管制合规，以及董事会的决策和 CEO 黄仁勋的行动。公司同期大幅扩充风险披露，直接点名 CEO 辞职又复职这件事已引发媒体关注和股东担忧。股价自 10 月高点已跌 44%，几乎吐光黄仁勋 11 月 23 日回归后的全部涨幅。</p>
+<div class="pick">业绩已经退居二线，今天市场定价的是「治理折价」——四家监管机构同时上门，这种事儿在英伟达身上是头一遭。</div><a class="src" href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>黄仁勋复职后只领 1 美元年薪，四名高管各拿 1500 万美元股权</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">CNBC / 8-K</span></div>
+<p>配套的 8-K 显示：黄仁勋复职后年薪为 1 美元；CFO Colette Kress、总法律顾问 Tim Teter 等四名资深高管各获 1500 万美元股权奖励。同时披露：本季美国市场收入 729 亿美元，中国（含香港）加台湾合计 413.5 亿美元、占 36%；台湾前五大直接客户贡献了该区 91% 的收入。</p>
+<div class="pick">1 美元薪水是姿态，1500 万美元留人是实质——董事会已经认定，现在的英伟达最缺的不是订单，是稳住核心班底。</div><a class="src" href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" target="_blank" rel="noopener">原文 →</a></article>
+</section>
+
+<section class="sec"><h2>🌍 国际前沿</h2>
+<article class="card"><div class="head"><h3>Nano Banana 3：能点选物体局部改图，还能拆图层、出矢量</h3><span class="tag" style="background:rgba(139,92,246,0.15);color:#a78bfa">Google / HN 1284 分</span></div>
+<p>谷歌 12 月 8 日发布最新图像模型。核心变化是空间理解：点一下、涂一笔或写一句就能圈出物体像素边界，只改它、别处不动；一张平面图能拆成背景/物体/文字三层，被遮住的部分自动补全；支持透明背景、按 hex 指定颜色、按字体名改文字；API 可输出 SVG，在矢量文件里继续改字和特效。原生 1K/2K，可升到 4K、8K。已进 Gemini App、AI Studio、Flow、Adobe、Figma Weave。</p>
+<div class="pick">图像生成正式进入「编辑工作流」阶段：以前是一张图重生成十次，现在是改一个像素级对象。</div><a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>谷歌给 Gemini 配上「mini」小助手：有独立邮箱和网盘</h3><span class="tag" style="background:rgba(22,163,74,0.15);color:#4ade80">TechCrunch</span></div>
+<p>12 月 9 日谷歌大改企业版 Gemini，推出彩色团子状的 Minis 子代理：用你自己的凭据跑，只访问你授权的系统和数据，只跟你交互；分「个人」和「团队」两种，团队版可做跨系统交接。每个 mini 有自己的邮箱和 Google Drive 账号，可以像同事一样协作。同时上线多模型编排——每一步可手选模型，也可交给 Gemini 自动挑最省的那个。</p>
+<div class="pick">Meta 的 Muse、OpenAI 的 Dots、谷歌的 Minis，三家都在给软件「装脸」——不是审美，是降低企业采购的心理门槛。</div><a class="src" href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>AI 的「杰文斯悖论」开始失效：用量涨 89%，支出却没涨</h3><span class="tag" style="background:rgba(22,163,74,0.15);color:#4ade80">TechCrunch / Citadel·Ramp</span></div>
+<p>Citadel Securities 与支出平台 Ramp 的数据显示：7 月底以来 token 总消耗涨了 89%，但总支出基本持平，因为平均单价跌了 47%。企业也在变精：AI 支出首年月均增长 23.6%，到第 18 个月只剩 6.8%；近七成企业一年内同时用多家供应商，每月约 8% 会换供应商。11 月 OpenAI 的 token 支出降 6.2%，Anthropic 升 5.5%。开源模型只占企业支出 1%，但实实在在压住了头部厂商的定价上限。</p>
+<div class="pick">整个 AI 基建叙事都建立在「越便宜用得越多」上，这组数据第一次让它出现裂缝——比英伟达跌 44% 更值得记。</div><a class="src" href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>Theta：第一个「以神经网络为数据」的基础模型，直接学权重</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">HN 463 分</span></div>
+<p>Weight Space Labs 与圣加仑大学发布 Theta，3B 参数，从 320 万个开源模型里挑 5 万个训练，喂了 1700 亿「权重 token」。它把任意网络编码成 256 维 token 并能解码回可用权重：ResNet-50 压缩两倍重建后准确率 60.4%，在潜空间精修 10 步到 67.4%（原模型 76.3%）；小 CNN 直接在潜空间里训练，比在权重上用 Adam 少 2.8 倍步数就达到 66%。</p>
+<div class="pick">以前「生成一个模型」要靠训练，现在可以像画图一样在潜空间里走两步。思路刚起步，但方向很硬。</div><a class="src" href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>欧盟被指「走后门」推进 Chat Control 通信扫描</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">HN 1037 分</span></div>
+<p>法律评论文章指控欧盟正试图绕过正常立法程序，把强制扫描私人通信的 Chat Control 条款塞进流程，引发 HN 上单日过千分讨论。反对者的核心不是「要不要防儿童色情」，而是端到端加密一旦留后门，所有人都在裸奔。</p>
+<div class="pick">这条对做出海和跨境业务的人有实际影响：欧洲客户对数据落地的要求会再加一层。</div><a class="src" href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance" target="_blank" rel="noopener">原文 →</a></article>
+</section>
+
+<section class="sec"><h2>🇨🇳 国内动态</h2>
+<article class="card"><div class="head"><h3>国产灵巧手跑出黑马：成立半年，在迪拜火了</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div>
+<p>高端腱绳驱动灵巧手至今仍是少数玩家才做得出来的生意。这家公司成立半年就拿出一体化腱绳方案并在迪拜走红，暴露了物理 AI 竞争的另一面：算法再强，硬件上的功课一课都省不了。</p><a class="src" href="https://www.qbitai.com/2026/12/516225.html" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>秘塔把 AI 视频打到 1 分钱一秒：15 秒 2K 只要 2 毛</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div>
+<p>秘塔上线「白菜价满血 MiniMax H3」，把 AI 视频生成压到 1 分钱/秒，15 秒 2K 成片约 2 毛钱，直接把「抽卡」这件事变成不值钱的日常操作。</p>
+<div class="pick">视频成本塌到分币级，做批量素材的人可以重算账了；真正的门槛会从「生成得起」变成「挑得出来」。</div><a class="src" href="https://www.qbitai.com/2026/12/516214.html" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>信通院全球大模型评测：前十只有 MiniMax M4 一家国内</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div>
+<p>中国信通院公布最新全球大模型评测结果，代码能力上强弱分化明显，前十席位里仅 MiniMax M4 来自国内，其余均为海外模型。</p><a class="src" href="https://www.qbitai.com/2026/12/516148.html" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>浙大校友三年两夺 NeurIPS 最佳论文，英伟达开源模型加冕</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div>
+<p>整个 11 月焦头烂额的英伟达，12 月在学术界拿到最高认可：其开源模型相关论文获 NeurIPS 最佳论文，作者中有一位浙大校友三年内第二次获奖。</p><a class="src" href="https://www.qbitai.com/2026/12/516163.html" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>太初元碁：AI4S 升温，超算与智算必须深度融合</h3><span class="tag" style="background:rgba(236,72,153,0.15);color:#f472b6">量子位</span></div>
+<p>在 MEET2027 上，太初元碁认为科学智能（AI4S）的需求正在快速上升，但技术闭环始终取决于核心业务场景，传统超算的精度与智算的吞吐需要融合而不是二选一。</p><a class="src" href="https://www.qbitai.com/2026/12/516191.html" target="_blank" rel="noopener">原文 →</a></article>
+</section>
+
+<section class="sec"><h2>🤖 AI 模型动态</h2>
+<article class="card"><div class="head"><h3>Kimi K3.1 Pro 追平 6 月闭源前沿：英国 AISI 网络靶场实测</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">UK AISI</span></div>
+<p>英国 AI 安全研究院用三套加强防护的新靶场（Doing Life、Doing Life Advanced、Zero Energy）对比：月之暗面 Kimi K3.1 Pro（10 月发布、11 月开权重）在攻击性网络任务上与 Anthropic 的 Claude Mythos 5（6 月闭源前沿）表现相当，是第一个达到这个水平的开源权重模型。它没有拒绝任何任务，也不需越狱；但两者都没攻破最难的 Zero Energy。</p>
+<div class="pick">开源与闭源的前沿差距官方测算仍在 4–7 个月，这意味着明年企业采购时的「够用」标准会被重写。</div><a class="src" href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>版本盘点：谷歌一周两条产品线，国内三家仍停在旧版本</h3><span class="tag" style="background:rgba(139,92,246,0.15);color:#a78bfa">汇总</span></div>
+<p>谷歌：Nano Banana 3（图像，12-08）+ Gemini minis 子代理（12-09）。Anthropic：Fable 5.2 / Mythos 5.2（11-09）仍是最新公开版。智谱 GLM-5.4（11-23，首个 loop transformer）。DeepSeek V4（4 月）之后无新版本，10-20 开源推理框架 DeepInfer。Qwen3.8-Max（8-03）。Theta（3B）作为新范式首次入场。</p><a class="src" href="https://z.ai/blog/glm-5.4" target="_blank" rel="noopener">GLM-5.4 →</a></article>
+</section>
+
+<section class="sec"><h2>🗣️ 大佬观点</h2>
+<article class="card"><div class="head"><h3>音乐出版商：Amodei「亲自」批准从 LibGen 下载 500 万本书</h3><span class="tag" style="background:rgba(234,179,8,0.15);color:#facc15">Music Business Worldwide / HN 508 分</span></div>
+<p>UMPG、Concord、ABKCO 在针对 Anthropic 的 30 亿美元诉讼中提交第三份修正起诉书（113 页），称 CEO Dario Amodei「亲自做出」从影子图书馆 LibGen 用 BT 下载约 500 万本书的决定，并引用他早年在 OpenAI 时期的一处「register libgen」代码改动作为证据。</p>
+<div class="pick">Anthropic 一边在政策文件里讲「安全」，一边被指亲手搬空影子图书馆——这条对它在欧洲和版权方的谈判桌杀伤力最大。</div><a class="src" href="https://musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>微软 CEO 纳德拉长文：光往数据中心塞天才，建不起前沿经济体</h3><span class="tag" style="background:rgba(234,179,8,0.15);color:#facc15">量子位</span></div>
+<p>纳德拉发长文谈「构建智能的前沿，以及用智能去构建的前沿」，指出只靠囤算力和招天才无法形成前沿经济体，关键是把智能扩散到既有产业里。业内普遍读作对 Dario Amodei「算力即国力」路线的暗讽。</p><a class="src" href="https://www.qbitai.com/2026/12/516185.html" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>Carmack：我挺好奇反 AI 的人到底为什么反</h3><span class="tag" style="background:rgba(234,179,8,0.15);color:#facc15">X / HN 489 分</span></div>
+<p>约翰·卡马克在 X 上表示对「反 AI 动机」感到好奇，引发长篇讨论。他没有站队，而是把反 AI 情绪拆成对失业、对权力集中、对质量下降三类担忧分别回应。</p><a class="src" href="https://twitter.com/ID_AA_Carmack/status/2130364067005251907" target="_blank" rel="noopener">原文 →</a></article>
+</section>
+
+<section class="sec"><h2>📄 前沿论文</h2>
+<article class="card"><div class="head"><h3>0.8B 小模型在安全护栏上打赢 70B–671B</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">arXiv 2612.11826</span></div>
+<p>YPipe 全栈神经符号平台提出「正交扩展」：不靠堆参数或测试时算力，而用符号规则与小型语言模型分工。论文称其 0.8B 模型在安全护栏任务上优于 70B 至 671B 的自回归/CoT 模型，并给出确定性输出。</p>
+<div class="pick">如果你的场景是「必须可判定」的合规审核，这条路线比换更大的模型便宜得多。</div><a class="src" href="https://arxiv.org/abs/2612.11826" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>医疗 LLM 新基准：临床安全、共情、谄媚性一起测</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">arXiv 2612.11759</span></div>
+<p>论文指出传统语言指标测不出临床安全，构建了同时评估临床精确性、共情表达与「谄媚」（顺着用户说）的基准，覆盖自动分诊与推荐场景，并给出在真实医疗部署前的红线建议。</p><a class="src" href="https://arxiv.org/abs/2612.11759" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>给「自改进智能体」装一道永远有效的统计闸门</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">arXiv 2612.11856</span></div>
+<p>多代自我修改会让智能体在序列误差累积下崩坏。论文提出宪法式多阶递归自改进：用 anytime-valid 统计检验做准入，加沙箱化元优化，让每一代改动的收益可被统计验证，而不是靠单次评测运气。</p><a class="src" href="https://arxiv.org/abs/2612.11856" target="_blank" rel="noopener">原文 →</a></article>
+</section>
+
+<section class="sec"><h2>📑 研报解读</h2>
+<article class="card"><div class="head"><h3>高盛：明年超配港股，南向资金料净流入千亿美元</h3><span class="tag" style="background:rgba(22,163,74,0.15);color:#4ade80">高盛 · 12-09</span></div>
+<p>高盛中国股票策略分析师付思在接受采访时表示「明年的港股行情会比今年更好」，维持超配港股，预计南向资金明年净流入约千亿美元。其 2027 年展望给出的量级是：中国股市回报 15%–20%，沪深300 上涨约 10%，MSCI 中国上涨约 23%。</p>
+<div class="pick">外资的口径已经从「要不要看多中国」转成「A 股还是港股」——增量资金在南向，不在北向。</div><a class="src" href="https://www.21jingji.com/article/20261209/herald/55bb20825b9fdcfa3d52a0c2a0bb2d49.html" target="_blank" rel="noopener">原文 →</a></article>
+<article class="card"><div class="head"><h3>中金：2027 年强美元逐步退坡，美元中枢有下移压力</h3><span class="tag" style="background:rgba(139,92,246,0.15);color:#a78bfa">中金公司 · 12-09</span></div>
+<p>中金研报认为，2027 年美元指数仍受美国相对利率和增长优势支撑，但这一优势会逐步收窄，美元中枢面临下移压力；美国就业仍有韧性、核心服务通胀回落偏慢、AI 投资继续支撑增长，美联储维持限制性。含义：人民币汇率的外部压力边际缓解，但节奏取决于美联储实际动作。</p><a class="src" href="https://www.cls.cn/detail/2556839" target="_blank" rel="noopener">原文 →</a></article>
+</section>
+
+<section class="sec"><h2>⚡ 一句话快讯</h2>
+<div class="quick">
+<div class="qi"><b style="background:rgba(37,99,235,.18);color:#60a5fa">英伟达</b>第三财季末至 12 月 7 日新增投资承诺 110 亿美元（36氪）</div>
+<div class="qi"><b style="background:rgba(37,99,235,.18);color:#60a5fa">英伟达</b>非上市股权投资亏损，计提 18 亿美元资产减值（36氪）</div>
+<div class="qi"><b style="background:rgba(234,179,8,.18);color:#facc15">利率</b>香港金管局上调基准利率 25 个基点至 4.5%（36氪）</div>
+<div class="qi"><b style="background:rgba(234,179,8,.18);color:#facc15">银行</b>摩根大通预计 2027 年支出 1160-1170 亿美元，高于预期（36氪）</div>
+<div class="qi"><b style="background:rgba(239,68,68,.18);color:#f87171">安全</b>HashiCorp 确认 HCP Terraform 遭未授权访问（HN 370 分）</div>
+<div class="qi"><b style="background:rgba(34,197,94,.18);color:#4ade80">软件</b>LibreOffice 下载与捐款创纪录，欧洲对美科技警惕上升（HN 354 分）</div>
+<div class="qi"><b style="background:rgba(168,85,247,.18);color:#c084fc">硬件</b>柯达复活缩微胶片，主打长期档案保存（HN 474 分）</div>
+<div class="qi"><b style="background:rgba(236,72,153,.18);color:#f472b6">金融</b>GameStop 清空全部比特币持仓，卖出价低于买入价（HN 299 分）</div>
+</div>
+</section>
+
+<section class="sec"><h2>📊 雷石股份公告</h2>
+<article class="card"><div class="head"><h3>最新：11-23 第六次临时股东会决议 + 律所法律意见书</h3><span class="tag" style="background:rgba(37,99,235,0.15);color:#60a5fa">NEEQ 875080</span></div>
+<p>雷石股份（875080）今日无新增公告。全国股转系统按代码查询共 145 条，最新两条为 2026-11-23 的《2026 年第六次临时股东会会议决议公告》和上海市锦天城律师事务所出具的法律意见书；再往前是 11-17《关于股东所持公司股票自愿限售的公告》。11-03 那一批 20 余份「北交所上市后适用」治理制度（章程草案、三会工作细则、信息披露与内审制度等）已构成完整的上市配套文件包。具体议案以公告原文为准。</p>
+<div class="pick">文件节奏说明辅导期在收尾：治理制度齐了、股东会过了、股份自愿限售也做了，接下来看申报受理。</div><a class="src" href="https://www.neeq.com.cn/disclosure/announcement.html?stockCode=875080" target="_blank" rel="noopener">公告页 →</a></article>
+</section>
+
+<section class="sec"><h2>🚀 今日可做项目</h2>
+<p style="font-size:13px;color:#7c8aa5;font-style:italic;margin-bottom:10px">BuilderPulse 今日无报告，以下为替代方向。</p>
+<article class="card"><div class="head"><h3>用 Theta 做「模型检索/血缘」小工具</h3><span class="tag" style="background:rgba(139,92,246,0.15);color:#a78bfa">灵感</span></div>
+<p>Theta 能把 5 万个 Hugging Face 模型编码进同一潜空间，94% 情况下最近邻来自同一领域。可做：输入一个开源模型 → 找同源/衍生/替代品，输出选型卡片。数据全靠公开权重，工作量集中在前端和评测口径。</p></article>
+<article class="card"><div class="head"><h3>Nano Banana 3 的 SVG 图层输出 → 电商主图批量改版</h3><span class="tag" style="background:rgba(139,92,246,0.15);color:#a78bfa">灵感</span></div>
+<p>API 支持把平面图拆层并输出可编辑 SVG，文字能直接在矢量文件里改。可做：给同一 SKU 的几十张主图批量换价签、换文案、换配色（按 hex），保留原有版式。比重新生成便宜且不跑版。</p></article>
+</section>
+
+<section class="sec"><h2>📡 行业情报雷达</h2>
+<article class="card"><div class="head"><h3>今日最强叙事：英伟达的治理问题压过了业绩</h3><span class="tag" style="background:rgba(255,107,53,0.15);color:#ff6b35">雷达 60 条</span></div>
+<p>· 🔴 谷歌推 Gemini minis，把「人设」做成企业级入口（TechCrunch）<br>
+· 🟡 Kimi K3.1 Pro 在 AISI 新靶场追平 6 月闭源前沿，开源首次到位<br>
+· 🟡 Reuters/Ipsos：美国人对黄仁勋与 AI 的信心同时下滑，多数受访者认为推动其复职不妥<br>
+· 🟡 英伟达延交 10-Q 后披露 SEC/DOJ/商务部/多州调查，CNBC 评「重增长轻治理，现在付代价」<br>
+· 🟡 Anthropic 试图阻止 Claude 被用来攻破安全系统（BBC），与 AISI 结论形成对照</p>
+<div class="pick">趋势观察：算力叙事进入「信心折价」阶段——一边是 Jevons 悖论的用量/支出数据走弱，一边是英伟达的治理与监管风险同时暴露，两边指向同一件事：AI 基建的估值要靠利润而不是故事来撑了。</div></article>
+</section>
+
+<article class="card chick-card"><div class="head"><h3>🐤 小鸡点评</h3></div>
+<p>今天真正的头条不是哪个模型又变强，而是英伟达被四家监管同时查、还补交了延迟的 10-Q——股价从 10 月高点跌了 44%。配合 Citadel 和 Ramp 那组数据（用量涨 89%、支出没涨、单价跌 47%），AI 基建的「越便宜用得越多」正在被现实打折。对老大来说有两点可用：一是出海和跨境业务要盯紧欧洲的数据合规走向（Chat Control），二是视频和图像的成本已经塌到分币级，做素材批量生产的账可以重算了。</p></article>
 
 <footer>
-  小鸡AI早报 · 每日 8 点准时送达 · 看板（手机可直接打开，含语音）：<a href="https://chupiandazi.cn/briefing/">https://chupiandazi.cn/briefing/</a> · 语音版约 4 分钟
+小鸡AI早报 · 每日8点准时送达 · 看板（手机可直接打开，含语音）：https://chupiandazi.cn/briefing/ · 语音版约5分<br>
+数据源：MIT Technology Review / TechCrunch / Ben's Bites / arXiv / 量子位 / 36氪 / Hacker News · 雷石公告来自全国股转系统
 </footer>
 </div></body></html>
