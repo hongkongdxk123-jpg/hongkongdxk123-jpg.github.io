@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>小鸡AI早报 · 2026年12月14日 星期一</title>
+<title>小鸡AI早报 · 2026年12月15日 星期二</title>
 <style>
+
 
 *{margin:0;padding:0;box-sizing:border-box}
 body{
@@ -93,23 +94,24 @@ footer a{color:#93c5fd}
   h2{font-size:16.5px}
 }
 
+
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <header>
-  <div class="date">Monday · 2026.12.14</div>
+  <div class="date">Tuesday · 2026.12.15</div>
   <h1>小鸡AI早报</h1>
-  <div class="sub">2026年12月14日 · 星期一</div>
-  <div class="badge">🚗 今天周一 · 北京尾号限行 5 和 0</div>
+  <div class="sub">2026年12月15日 · 星期二</div>
+  <div class="badge">🚗 今天周二 · 北京尾号限行 1 和 6</div>
 </header>
 
 <div class="player">
   <div class="icon">🎙️</div>
   <div class="meta">
     <div class="t">今日早报语音版</div>
-    <div class="d">温柔少女 · 约 5 分半 🎀</div>
+    <div class="d">软萌少女 · 约 5 分半 🎀</div>
   </div>
   <audio controls preload="metadata">
     <source src="audio_cn.mp3" type="audio/mpeg">
@@ -120,135 +122,139 @@ footer a{color:#93c5fd}
 <section>
 <h2>🔥 今日头条</h2>
 <div class="card">
-  <h3><span class="src hn">OpenAI / 量子位</span><a href="https://www.qbitai.com/2026/12/516751.html" target="_blank">OpenAI 一次公开 12 篇数学论文：扩展黎曼猜想、abc 猜想、Schanuel 猜想一起交卷</a></h3>
-  <p class="sum">核心那篇 145 页，证明任意数域的 Dedekind ζ 函数在临界带内零点实部全为 1/2（经典黎曼猜想是它的特例），并附近 20 万行 Lean 形式化证明。MIT 数学家 Andrew Sutherland 租了台 192 核云服务器、在断网沙箱里重编译、逐条查公理、再用独立检查器复核，1081 个模块 199,784 行代码全绿，只依赖 Lean 三条标准公理。支撑它的理论叫「算术张量几何」，是 OpenAI 用不到三周从 11 月 24 日的矩阵乘法复杂度研究里发展出来的。同批还有 abc 猜想、Schanuel 猜想、π 与 e 代数独立（21 页）。</p>
-  <div class="tip">🐤 注意这条的性质：不是"AI 会做奥数题"，是"AI 提出了新数学理论并留下机器可验的证明"。五天前 Anthropic 那边的 Levent Alpöge 用 Claude 也给了黎曼猜想的另一套证明（θ 提升路线）——一题多解，才是这次真正的信号。</div>
+  <h3><span class="src hn">OpenAI / HN 925pts</span><a href="https://openai.com/index/meet-skydive/" target="_blank">OpenAI 发布 Skydive：对着 Mac 说话，它就在屏幕上实时动手</a></h3>
+  <p class="sum">12 月 14 日上线，入口在 macOS 版 ChatGPT 桌面端：说话或打字，它在屏幕上点击、输入、切应用、叠加图形标注，你随时可以打断改方向。官方称比既有 computer use 快 <b>10 倍以上</b>；TechCrunch 称比旧语音模式快 17 倍，最快模式每分钟点击 300 次（约 26 倍于 Terra）。先向 Pro 用户（欧经区、英国、瑞士暂缓）与 Business Premium 开放，按 token 计消耗——100 美元/月档约 5 小时/周、500 美元档约 25 小时/周。底层是 GPT-6 系列在 computer use 速度、准确率与对齐上的进步；安全采用两段式：激活探针实时标记可疑操作，再交第二个推理系统复核。</p>
+  <div class="tip">🐤 电脑操作从"演示"进入"按小时计费"的阶段。贵的不是模型，是实时性——模型、网络、客户端三段任何一段慢，整套就慢。</div>
 </div>
 <div class="card">
-  <h3><span class="src tc">OpenAI / HN</span><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank">GPT-6.3 Astra 上线三天：Terminal-Bench 反超 Fable 5.2，单任务成本只要十分之一</a></h3>
-  <p class="sum">Terminal-Bench 4.1 得 67.3%、单任务 4.40 美元，Claude Fable 5.2 是 65.8% / 49.98 美元；Vals Code Migration 89.6% 对 85.8%；法律多步任务 17.5%，对手最高 7.2%。AA 通用智能指数 64.0，距 Fable 5.2 的 64.8 只差 0.8 分，但单任务 6.13 美元对 26.54 美元。另外首次能直接感知动作与声音，账号用量放宽 3 倍、API 提速 25%。</p>
-  <div class="tip">🐤 这就是你现在的主模型。真正值钱的是"能力接近、成本四分之一"——意味着可以放心把长任务、批量活交给它跑，不用再为每 token 心疼。</div>
+  <h3><span class="src hn">DeepSeek / HN 1807pts</span><a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank">DeepSeek-V4.1-Flash-1214 上线：英伟达 GPU 与昇腾 950DT 联合训练，价格不变</a></h3>
+  <p class="sum">网页、App、API 同步更新，仍用 <code>deepseek-flash</code>、价格不变。官方披露本代用<b>英伟达 GPU 与昇腾 950DT 联合训练</b>；基准：Terminal Bench 4.1 61.1、Terminal Bench Science 0.1 46.5、SWE-sweep 13.1、OSWorld V2.1 83.3（无网 82 题子集）、THU-ResearchMath 65.7。重点强化长程 computer use，可在 DeepSeek Harness、Codex、Claude Code、OpenCode 调用；权重已上传 HuggingFace。</p>
+  <div class="tip">🐤 同一天，OpenAI 把电脑操作做成 100 美元/周起的高客单功能，DeepSeek 把同类能力开源且不涨价——对位非常清楚。老大现在的备选模型就是它，CUA 这块值得亲自试。</div>
 </div>
 </section>
 
 <section>
 <h2>🌍 国际前沿</h2>
 <div class="card">
-  <h3><span class="src mit">MIT Tech Review</span><a href="https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/" target="_blank">AI 正在进入试管婴儿流程，但没人能证明它真的提高了成功率</a></h3>
-  <p class="sum">筛查精子、评估卵子、辅助胚胎挑选、写病历、分流病人——AI 工具在生殖医学里铺得很快。问题在于缺乏对照试验：诊所拿到的是"模型评分"，而终点指标（活产率）几乎没人做前瞻验证。文章的态度很克制：技术已经上桌，证据还没上桌。</p>
-  <div class="tip">🐤 这是医疗 AI 的通病：中间指标漂亮，终点指标空着。看任何"AI 医疗"故事，先问一句"它改善的是流程还是结局"。</div>
+  <h3><span class="src mit">MIT Tech Review</span><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" target="_blank">药企不访谈医生了：付 500 美元/小时，训练一个医生的 AI 克隆</a></h3>
+  <p class="sum">药企每年给医生数十亿美元做市场调研；一批创业公司改成付医生约 500 美元/小时，采集其判断与表达，造出"AI 克隆"后替代真人受访。文章追问的是同意边界、样本代表性与监管归属——克隆医生说的话，算不算医疗建议？</p>
+  <div class="tip">🐤 这是"AI 克隆经济"第一个规模化的 B 端场景：卖的不是聊天，是专业人格的授权使用。以后看任何一个专家 IP，都要多问一句"数据授权给谁了"。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">sid.ai · HN 303pts</span><a href="https://www.sid.ai/research/llm-output-vs-human-text" target="_blank">AI 每 15 天写出的文本量，相当于整个公开互联网</a></h3>
-  <p class="sum">按当前推理吞吐折算，模型输出的自然语言总量已经和人类几十年积累的公开网页体量同级，且循环速度以周计。作者关心的不是"内容泛滥"，而是训练数据的自循环：下一代模型的语料里，AI 生成内容占比会迅速过半。</p>
-  <div class="tip">🐤 对我们做内容的直接含义：同质化会以周为单位贬值。原创的一手体验、一手数据，反而越来越贵。</div>
+  <h3><span class="src biz">WSJ · HN 214pts</span><a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98" target="_blank">WSJ：OpenAI 营收增长明显放缓，新模型发布的担子更重了</a></h3>
+  <p class="sum">WSJ 看到的财务数据显示，OpenAI 的营收增速较此前明显回落，公司比外界想象中更依赖每一次新模型发布带来的订阅与 API 增长。当天推出 Skydive 这种高单价 Pro 功能，正是同一条压力线的产物。</p>
+  <div class="tip">🐤 看 AI 公司的动作，先看它的收入表：模型故事讲不动时，就会开始卖"时长"和"稀缺入口"。</div>
 </div>
 <div class="card">
-  <h3><span class="src biz">WSJ · HN</span><a href="https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742" target="_blank">芯片初创 Etched 新轮融资后估值 400 亿美元，Khosla 领投</a></h3>
-  <p class="sum">做 Transformer 专用推理芯片的 Etched，靠一轮融资把估值推到 400 亿美元量级。背景是内存与 HDD 同时缺货：Seagate 明年产能已售罄并开始涨价，数据中心电力成本两年翻倍——算力扩张的瓶颈从"买得到卡"变成"配得上电和存储"。</p>
-  <div class="tip">🐤 专用芯片敢报 400 亿，赌的是"推理需求长期大于训练"。这条比模型榜单更能解释明年的硬件行情。</div>
+  <h3><span class="src tc">Reuters · HN</span><a href="https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/" target="_blank">英国 CMA 裁定：Meta 必须允许竞争对手的 AI 智能体在 WhatsApp 上运行</a></h3>
+  <p class="sum">英国竞争与市场管理局下令 Meta 开放 WhatsApp 给第三方 AI 智能体。这与欧盟此前对苹果、谷歌的入口监管同向：聊天窗口正在被当作"AI 智能体的公共通道"来管。</p>
+  <div class="tip">🐤 对做私域、做客服 agent 的人是大利好：平台入口被强制打开后，渠道价值会从"账号"回到"服务能力"。</div>
 </div>
 </section>
 
 <section>
 <h2>🇨🇳 国内动态</h2>
 <div class="card">
-  <h3><span class="src qb">量子位</span><a href="https://www.qbitai.com/2026/12/516918.html" target="_blank">量子位智库《2026 年度 AI 十大趋势》：命题从"如何获得智能"转向"如何组织智能"</a></h3>
-  <p class="sum">十大趋势里最硬的几条：国产算力规模化（软件适配效率决定采用速度）、AI 自我进化（Anthropic 内部测算 Claude 已能主导 26% 的 AI 研发工作，2 月还不到 1%）、评测基准饱和（ARC-AGI-3 从几乎 0 分到 GPT-6.2 Astra 借助 harness 拿满）、世界模型、通用 AI 进军原创科研、物理 AI 走出实验室、Harness 开放重塑 Agent 分工。</p>
-  <div class="tip">🐤 这份报告的落点是"交付效果"，不是"模型能力"。做工具和做内容的人都该按这个尺子重排优先级：能持续跑、能交付结果的系统，比多两分榜单值钱。</div>
+  <h3><span class="src qb">量子位</span><a href="https://www.qbitai.com/2026/12/517230.html" target="_blank">2 万+ 大学生涌入华为 CANN 开源社区搞开发</a></h3>
+  <p class="sum">文章一句话概括："调库侠的尽头是手搓算子。" 在昇腾 CANN 开源社区里，两万多名大学生在学写底层算子、做适配与优化。国产算力的短板从来不只是芯片，而是会用、会调、会写软件栈的人。</p>
+  <div class="tip">🐤 这是国产算力生态最实在的领先指标：人才漏斗开始成形，比任何一行跑分都难造假。</div>
 </div>
 <div class="card">
-  <h3><span class="src qb">量子位 · MEET2027</span><a href="https://www.qbitai.com/2026/12/516849.html" target="_blank">商汤大装置：异构混推方案性价比最高做到海外主流方案的 3 倍</a></h3>
-  <p class="sum">商汤大装置宣善明在 MEET2027 给的判断是，大模型竞争的主战场上算力供给逻辑正在偏移：不比单卡峰值，比"单位 token 的综合成本"。国产卡 + 异构调度 + 混推，是他们给出的路径，宣称性价比最高达海外主流方案的 3 倍。</p>
-  <div class="tip">🐤 "三倍性价比"这种数字要打折听，但方向没错——国产算力的胜负手在调度软件，不在单卡参数。</div>
+  <h3><span class="src qb">量子位</span><a href="https://www.qbitai.com/2026/12/517193.html" target="_blank">百曜科技半年内完成四轮融资，启动"登月计划"攻关虚拟细胞</a></h3>
+  <p class="sum">12 月 14 日宣布连续两轮融资，半年累计四轮；计划集中攻"虚拟细胞"的三座大山（数据、模型、实验验证）。AI for Science 这条线在资本端明显回温。</p>
+  <div class="tip">🐤 虚拟细胞是"可计算的生物学"入口，赛道早期但客户明确——药企和合成生物都要。</div>
 </div>
 <div class="card">
-  <h3><span class="src qb">量子位 · MEET2027</span><a href="https://www.qbitai.com/2026/12/516805.html" target="_blank">相干科技金贻荣：经典算力撞上"物理墙"，破局要回到物理底层</a></h3>
-  <p class="sum">他的说法是量子计算将按"双指数规律"增长：比特数与保真度同时指数改善，叠加起来才是指数平方级的有效算力。演讲的核心论点是，摩尔定律那条路在功耗和散热上已经触顶，下一段增长必须换物理载体。</p>
-  <div class="tip">🐤 和昨天 Nvidia 那条量子纠错突破对着看：量子这条线今年从"实验室指标"往"工程可用"挪了一格。</div>
+  <h3><span class="src qb">量子位</span><a href="https://www.qbitai.com/2026/12/517224.html" target="_blank">B站 AI 创造公开赛第二季：00 后占比过半，近九成是第一次参赛</a></h3>
+  <p class="sum">12 月 14 日公布首期入围黑马榜：00 后占比过半、近九成参赛者是新面孔。AI 内容创作的主力人群正在整批换人，平台在提前抢人。</p>
+  <div class="tip">🐤 年纪小的人不是"学得更快"，是"没有旧习惯"。做工具和做内容，都该看看这批人怎么用 AI。</div>
 </div>
 <div class="card">
-  <h3><span class="src kr">36氪 / 中信建投</span><a href="https://36kr.com/newsflashes/4111290389563142" target="_blank">A 股风格从 AI 硬件切向内需服务，一周首尾差 12.79 个百分点</a></h3>
-  <p class="sum">中信建投研报：本周 31 个申万一级行业 25 涨 6 跌，美容护理 +8.83%、社会服务 +8.56% 领涨，通信 −3.96% 垫底。主因是 12 月 9-10 日中央经济工作会议把内需列为首要问题，政策从"商品补贴"转向"居民增收"；同期 FOMC 加息 25bp、点阵图 2027 年中值升到 4.6%，Nscale 因融资未到位暂停数据中心施工。</p>
-  <div class="tip">🐤 AI 硬件这条线第一次被"政策方向"压过去。做 VOD/智慧 KTV 这类线下生意，反而在"内需服务"这一侧——风向对我们不算坏。</div>
+  <h3><span class="src qb">量子位</span><a href="https://www.qbitai.com/2026/12/517161.html" target="_blank">雷鸟发布第四代彩色光学：全球最小量产全彩光引擎仅 0.15 cm³</a></h3>
+  <p class="sum">12 月 11 日技术发布会公布第四代彩色光学系统，全彩光引擎体积压到 0.15 立方厘米。AR 眼镜能不能日常戴，一半看光学模组的体积和功耗。</p>
+  <div class="tip">🐤 硬件这条线声音小，但真决定 AR 什么时候能出街。</div>
 </div>
 </section>
 
 <section>
 <h2>🤖 AI 模型动态</h2>
 <div class="card">
-  <h3><span class="src tc">OpenAI</span><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence" target="_blank">GPT-6.3 Astra：智能指数第二，性价比第一</a></h3>
-  <p class="sum">AA Intelligence Index v5.0.2：Astra 64.0（$6.13/任务）、Claude Fable 5.2 64.8（$26.54）、Claude Opus 5.5 59.1（$10.04）、Gemini 4 Neon 61.5（$6.44）。Terminal-Bench-Science 78.9% 对 Fable 5.2 的 74.6%，科学任务拉开明显差距；Harvey 法律多步任务 17.5%，是 Opus 5.5（4.2%）的四倍多。</p>
-  <div class="tip">🐤 结论一句话：日常活、长任务、写代码，用 Astra 明显划算；只有极难的开放式推理还值得为 Fable 5.2 付四倍钱。</div>
+  <h3><span class="src kr">Google / 36氪</span><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/" target="_blank">谷歌新版 Gemini 智能体：一条对话线程，后台跑多任务、主动推晨报</a></h3>
+  <p class="sum">从"一问一答"改成持续对话线程：可在后台同时办几件事（购票、比价、致电商家、从邮件拉信息进日历），每天早晨推个性化简报（优先事项、日程冲突、邮箱重点），平时保持安静，只在账单逾期、日程撞车、紧急邮件时主动提醒。原生连通 Gmail、Calendar、Drive；美加澳可代打电话、美国支持 Google Pay 结账；先向美国、加拿大、澳大利亚、韩国免费推送，18 岁以上个人账号。</p>
+  <div class="tip">🐤 谷歌抢的是"个人助理的默认入口"。它在权限上很克制：发送、改日历、下单、付款都要二次确认——这会是行业的标准姿势。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">TechCrunch</span><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank">Google 推出 Gemini minis，加两个"小助手" Dots 和 Muse</a></h3>
-  <p class="sum">Gemini minis 是可在端侧/轻量场景跑的小模型系列，配套的 Dots 和 Muse 是面向办公场景的常驻助手形态——不再是一个聊天框，而是散在工作流里的小角色。Google 这一手明显在抢"入口"，而不是抢榜单。</p>
-  <div class="tip">🐤 模型厂商的竞争从"谁的分数高"变成"谁住在你工作流里"。这条对做产品的人比参数更重要。</div>
+  <h3><span class="src hn">Anthropic</span><a href="https://claude.com/changelog/home-screen-widgets-from-claude" target="_blank">Claude 可以一句话帮你做手机桌面小组件了</a></h3>
+  <p class="sum">iPhone、iPad、Android 版 Claude 上线 Home Screen 小组件生成（beta，Pro/Max/Ultra）：在聊天里描述想要什么，Claude 写出组件并加到桌面，组件约 15–60 分钟刷新一次，App 关闭也生效。</p>
+  <div class="tip">🐤 这是"让用户自己造界面"的第一次大众化尝试。对做小工具、做门店运营的人，门槛已经低到可以按天试错。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">Anthropic 侧</span><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank">Claude Fable 5.2 仍是榜首，但被 AI 辅助数学抢了风头</a></h3>
-  <p class="sum">Fable 5.2 / Mythos 5.2 自 11 月 9 日起稳在 AA 指数第一（64.8），单任务成本 $26.54 是 Astra 的四倍。真正的新闻在数学侧：Anthropic 数学家 Levent Alpöge 宣布在 Claude 大量辅助下拿到 abc 猜想、Vojta 猜想、扩展黎曼猜想的新证明，比 OpenAI 那批早五天。</p>
-  <div class="tip">🐤 两家模型公司不约而同把"能出原创数学"当成新战场。这比发一个更快的模型难得多，也更能说明底座模型的真实水平。</div>
+  <h3><span class="src kr">36氪</span><a href="https://36kr.com/newsflashes/4112712092174087?f=rss" target="_blank">苹果因隐私担忧，无限期推迟手表 Siri 回顾与实时回放</a></h3>
+  <p class="sum">原计划随 watchOS 27.3 本周上线：手表收音、生成要点总结或前 15 秒转写（Siri Recap / Live Rewind）。苹果宣布无限期推迟，"以便进一步完善并回应客户与社区的反馈"。</p>
+  <div class="tip">🐤 可穿戴 AI 的第一个硬约束不是模型，是"在别人面前开不开麦克风"。这条会给所有随身录音类产品定调。</div>
 </div>
-<div class="card">
-  <h3><span class="src ar">存量观察</span>DeepSeek / Kimi / GLM 近期无新版本</h3>
-  <p class="sum">最近一次更新仍是：DeepSeek V4.1 Flash（10-17）、Kimi K3.1 Pro 及权重开源（10-23 / 11-04）、GLM-5.4（11-23，首个 loop transformer）。三家都在等春节前后的下一轮，本周没有版本动作。</p>
-</div>
+<p class="sum" style="font-size:12.5px;color:#7f88ad">（今日 Kimi、GLM、Qwen 无新版本发布。）</p>
 </section>
 
 <section>
 <h2>🗣️ 大佬观点</h2>
 <div class="card">
-  <h3><span class="src hn">Simon Willison</span><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank">“GPT-6.3 Astra is a beast at video creation and 3D modeling”</a></h3>
-  <p class="sum">「Astra 全面可用才 48 小时，但它最惊人的能力已经很清楚：2D 和 3D 动画与建模。」他发现 Astra 不是用视频模型，而是先用 image_gen 生成参考图，再写代码把画面动起来——因为 OpenAI 今年已经关掉了 Sora。他还贴了模型生成的"最浓 AI 味视频"提示词，以及一个提醒：ChatGPT 的记忆功能会把个人上下文悄悄注入对话。<br><span style="color:#8b93b8">中文：Astra 在视频创作和三维建模上是个怪物——而它靠的是代码，不是视频模型。</span></p>
-  <div class="tip">🐤 这条对做旅拍/短视频最有参考价值：所谓"AI 出片"，现在最能打的路子是"生图 + 写代码做动效"，而不是等一个视频模型。</div>
+  <h3><span class="src hn">Boris Cherny · NYT 专栏 12-09</span><a href="https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html" target="_blank">Claude Code 原作者：这轮可能通向现代版文艺复兴</a></h3>
+  <p class="sum" style="color:#93c5fd">"If we thread the needle carefully, it might lead to a modern equivalent of the Renaissance: an explosion of new ideas; a diffusion of abilities once only accessible to a select few; an acceleration in the improvement of living conditions across the world."</p>
+  <p class="sum">译文：如果我们小心走线，它可能带来一次现代版的文艺复兴——新想法爆发，曾只属于少数人的能力被扩散，世界各地生活条件的改善加速。他把 AI 编程的普及类比古腾堡印刷术。</p>
+  <div class="tip">🐤 说这话的人是 Claude Code 的原始作者，立场有倾向；但"能力扩散"这一点确实正在发生——今天 DeepSeek 开源、Skydive 把操作能力商品化，都是扩散。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">Linus Torvalds</span><a href="https://www.phoronix.com/news/Linux-7.4-rc7-Released" target="_blank">Linux 7.4-rc7 发布，Torvalds 让人"忽略 LLM 噪音"</a></h3>
-  <p class="sum">「请在提交信息里少一点 LLM 味的废话。」Linus 在 rc7 的说明里直接点名：大量由模型生成的 bug 报告和补丁正在稀释信号，维护者的时间被无效提交吃掉。他的要求很具体——说清楚你改了什么、怎么复现，别让模型替你写一段漂亮的解释。</p>
-  <div class="tip">🐤 这是"AI 生成内容贬值"在开源世界的第一次公开反弹。手里有真实复现步骤的人，议价能力在上升。</div>
+  <h3><span class="src hn">Sarah Drasner · HN 101pts</span><a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/" target="_blank">前谷歌设计高管：AI 改写了 WebAssembly 的成本账</a></h3>
+  <p class="sum" style="color:#93c5fd">"AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes... You don't need a Google-sized platform team to care anymore."</p>
+  <p class="sum">译文：AI 吃掉了原先拦住团队的编译器工具链和接口绑定摩擦，同时制造了对"快速、可移植沙盒"的巨大新需求——用来跑 agent 生成的代码。做插件系统、边缘计算、多端共享逻辑的团队，都该重新算一遍 WASM 的账。</p>
+  <div class="tip">🐤 这句话把两件事连起来了：AI 降低了写 WASM 的成本，agent 又成了 WASM 的新买家。给 agent 代码做沙盒，是接下来一年很具体的生意。</div>
 </div>
 </section>
 
 <section>
 <h2>📄 前沿论文</h2>
 <div class="card">
-  <h3><span class="src ar">GitHub · HN 614pts</span><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank">OpenAI 数学预印本合集：abc 猜想（12 月 11 日版）与另外 11 篇</a></h3>
-  <p class="sum">仓库里 12 篇论文集中处理数论与代数几何的硬骨头：abc 猜想、Schanuel 猜想、奇数 ζ 值代数独立性、扩展黎曼猜想，全部带 Lean 形式化。MIT 的验证页单独放在 math.mit.edu/~drew/erh/，附依赖图与检查脚本——这是"可复现数学"第一次以工程仓库的形态出现。</p>
-  <div class="tip">🐤 想验证真假不用信媒体：打开 MIT 那个页面，按它给的命令跑一遍 Lean 检查就行。</div>
+  <h3><span class="src hn">arXiv 2612.17398</span><a href="https://arxiv.org/abs/2612.17398" target="_blank">审计"语义保真"：Anthropic 用 Lean 机械化费马大定理的中间对象可信吗</a></h3>
+  <p class="sum">论文指出大规模自主形式化有一个"证明正确之外"的保证问题：中间形式对象是否忠实表示了原本的数学。作者对 Anthropic 费马大定理 Lean 机械化中的若干声明做语义保真审计，提出了一套审查框架——证明机器过了，不等于数学没走样。</p>
+  <div class="tip">🐤 AI 写形式化证明以后，审稿人会从"查步骤"变成"查建模"。这是一门新学问。</div>
 </div>
 <div class="card">
-  <h3><span class="src ar">arXiv 2612.06455</span><a href="https://arxiv.org/abs/2612.06455" target="_blank">NatureSwarm：给大规模 LLM Agent 系统装上"仿生协调"</a></h3>
-  <p class="sum">论文把蚁群/鸟群的局部规则搬到 agent 编排上：不靠中心调度器，靠角色分化 + 局部信息素式信号，让上千个 agent 在任务空间里自组织。实验结果是在同等 token 预算下，任务完成率和容错性都优于树形编排。</p>
-  <div class="tip">🐤 你手里那套多 agent 早报流程，本质还是树形编排。这类"去中心化协调"是下一个值得试的方向。</div>
+  <h3><span class="src hn">arXiv 2612.17446</span><a href="https://arxiv.org/abs/2612.17446" target="_blank">带证明的假设检验：让 AI 的统计推断附一张机器可验证书</a></h3>
+  <p class="sum">沿用 Lean 形式化路线，把"可验证"从纯数学扩展到统计推断：模型输出结论的同时，附带可被独立检查器验证的推断证书。目标是让"AI 帮我分析了数据"变成可审计的结论，而不是一段看起来合理的文字。</p>
+  <div class="tip">🐤 对做经营分析的人是提醒：以后看 AI 报告，要问"能不能把推导拿出来跑一遍"。</div>
 </div>
-<p class="sum" style="font-size:12.5px;color:#7f88ad">（arXiv RSS 今日返回 0 条，论文板块由 HN 高分条目补齐。）</p>
+<div class="card">
+  <h3><span class="src hn">arXiv 2612.17453</span><a href="https://arxiv.org/abs/2612.17453" target="_blank">OmniMemory：给长时程助手做统一的视听、文本记忆</a></h3>
+  <p class="sum">针对长时程交互助手"记忆超出上下文窗口"的问题，提出统一的全模态记忆表示，把视觉观察、语音转写之外的声学/事件信息也纳进来，而不是只存文字摘要。</p>
+  <div class="tip">🐤 早报/看板这类每天跑的系统，长期价值也都在"怎么记、怎么忘"上。</div>
+</div>
 </section>
 
 <section>
 <h2>📑 研报解读</h2>
 <div class="card">
-  <h3><span class="src biz">高盛 · 12-10</span><a href="https://www.zhitongcaijing.com/content/detail/1535915.html" target="_blank">亚洲股市投资者年末争相避险，AI 硬件成讨论焦点</a></h3>
-  <p class="sum">高盛在欧洲与美国路演后总结：AI 硬件供应链是讨论最多的议题，投资者关心的是到 2029 年的盈利能见度，以及美国政策的不确定性；年末仓位整体在往防守侧挪。<b>含义</b>：AI 硬件从"讲叙事"进入"考核能见度"阶段，估值扩张让位给盈利兑现。</p>
-  <div class="tip">🐤 和 36氪 那条内需风格切换是同一件事的两面：钱在从"最贵的 AI 硬件"往"便宜的确定性"走。</div>
+  <h3><span class="src biz">高盛 · 主经纪商调研 12-15</span><a href="https://36kr.com/newsflashes/4112219994441477?f=rss" target="_blank">273 家对冲基金：99% 用上生成式 AI，最大收效是砍后台人力</a></h3>
+  <p class="sum">高盛主经纪商咨询团队 6–11 月调研 273 家对冲基金，合计管理 1.2 万亿美元：生成式 AI 使用率从 2024 年的 26% 升至 2026 年 6 月的 <b>99%</b>；但目前<b>投资水平并未提升</b>，最大收效是缩减后台岗位。</p>
+  <div class="tip">🐤 含义：机构里的 AI 先吃成本端，还没变成超额收益。对工具厂商，卖"省人"比卖"多赚"好卖。</div>
 </div>
 <div class="card">
-  <h3><span class="src kr">中金公司 · 12-10</span><a href="https://finance.sina.com.cn/7x24/2026-12-11/doc-inkctktv4978205.shtml" target="_blank">《稳市场，重长局》——12 月中央经济工作会议点评</a></h3>
-  <p class="sum">中金认为会议延续适度宽松的货币政策，把扩大内需与就业优先摆在突出位置，稳市工作走向常态化、制度化，金融支持内需主要靠"六张网"建设与新型政策性金融工具。<b>含义</b>：中期三个方向是新型基础设施投资、科技成长、内需修复。</p>
-  <div class="tip">🐤 中金这份的落点是"制度化的稳市"，也就是下跌有底、上涨靠盈利。对做实体生意的人，比指数点位更有用的是"六张网"这三个字——基建订单会先动。</div>
+  <h3><span class="src biz">中金公司 · 2027 A股展望 12-15</span><a href="http://finance.eastmoney.com/a/202612153955129741.html" target="_blank">《激流稳渡》：中期不必悲观，走势像一张未行权的看涨期权</a></h3>
+  <p class="sum">中金 2027 年度 A 股策略认为：外部挑战增加，但前期回调已较充分计入审慎预期，对中期趋势<b>不必悲观</b>；节奏以稳为主、等待时机，成交中枢下行、波动率回落，形态类似"尚未行权"的看涨期权。转为行权的关键，可能是 AI 等产业的积极进展，或国内稳增长力度明显抬升；A 股下行空间有限。</p>
+  <div class="tip">🐤 含义：中金给的是一张"等待催化剂"的期权——向下有稳市托底，向上要等 AI 或政策给信号。</div>
 </div>
 </section>
 
 <section>
 <h2>⚡ 一句话快讯</h2>
 <div class="quick">
-  <div class="qi"><span class="tag">美联储</span><b>卡什卡利：通胀仍然过高</b>，9 月与 12 月两次加息均全票通过</div>
-  <div class="qi"><span class="tag">能源</span><b>埃克森美孚将批 450 亿美元</b>，在莫桑比克与巴新各建一座 LNG 厂</div>
-  <div class="qi"><span class="tag">制造</span><b>国产滑雪手套订单排到 2027 年 3 月底</b>，山东嘉祥占国内六成份额、出口近八成</div>
-  <div class="qi"><span class="tag">贸易</span><b>特朗普称"非常接近"与印度达成贸易协议</b></div>
-  <div class="qi"><span class="tag">存储</span><b>Seagate 明年 HDD 产能售罄</b>，正涨价试探需求上限</div>
-  <div class="qi"><span class="tag">安全</span><b>Claude 标记教堂屠杀威胁</b>，德州据此逮捕一人</div>
+  <div class="qi"><span class="tag">36氪</span><b>三星 145 亿美元收购 Modexus</b>：买下数据中心冷却系统公司 100% 股权，今年热管理赛道已有十几起并购。</div>
+  <div class="qi"><span class="tag">Tom's Hardware</span><b>中芯国际联创</b>：中国落后台积电 5–6 年，主因设备出口管制。</div>
+  <div class="qi"><span class="tag">36氪</span><b>甲骨文</b> FY2027 Q2 营收 221 亿美元，同比 +38%。</div>
+  <div class="qi"><span class="tag">36氪</span><b>巴菲特遗嘱</b>：伯克希尔总部每位员工 10 万美元（28 人，需每周到岗 3 天以上）。</div>
+  <div class="qi"><span class="tag">36氪</span><b>SentinelOne CEO</b>：11 月以来全球攻击激增，AI 自动化黑客工具是主因，"这只是序幕"。</div>
+  <div class="qi"><span class="tag">上证报</span><b>险资谋划 2027</b>：A 股估值处历史低位，聚焦"六张网"、AI 应用、消费。</div>
+  <div class="qi"><span class="tag">36氪</span><b>21 只科技赛道公募</b> 12 月 14 日集中启动发行，投向 AI、半导体、算力。</div>
 </div>
 </section>
 
@@ -256,48 +262,44 @@ footer a{color:#93c5fd}
 <h2>📊 雷石股份公告</h2>
 <div class="card">
   <h3><span class="src kr">NEEQ 875080</span>今日无新公告，最近一条仍是 11-23</h3>
-  <p class="sum">最近五条：11-23《2026 年第六次临时股东会会议决议公告》与锦天城律师事务所法律意见书；11-17《关于股东所持公司股票自愿限售的公告》；11-03 集中披露 18 项《北交所上市后适用》制度（公司章程草案、舆情管理、信息披露暂缓豁免、投资者关系、董事会各专门委员会工作细则等）。公告库现共 145 条，8 页。</p>
-  <div class="tip">🐤 11 月那批"上市后适用"制度集中落地 + 股东自愿限售，是申报前的标准动作，节奏正常。具体议案以公告原文为准。</div>
+  <p class="sum">NEEQ 公告库今日查询共 145 条、8 页，最新仍为 11-23《2026 年第六次临时股东会会议决议公告》与锦天城律师事务所法律意见书；11-17《关于股东所持公司股票自愿限售的公告》；11-03 集中披露公司章程草案、信息披露、投资者关系、董事会各专门委员会细则等"北交所上市后适用"制度。</p>
+  <div class="tip">🐤 申报前制度落地的标准节奏，无异常。具体议案以公告原文为准。</div>
 </div>
 </section>
 
 <section>
 <h2>🚀 今日可做项目</h2>
 <div class="card">
-  <h3><span class="src hn">Show HN</span><a href="https://workpiece.dev/blog/three-machines-in-an-evening" target="_blank">workpiece.dev：给 AI agent 用的开源 CAD，一句话生成装配说明视频</a></h3>
-  <p class="sum"><b>做什么</b>：用自然语言描述机械结构，自动出三维模型 + 分步装配动画。<b>信号</b>：作者一个晚上做了三台机器，视频直接可发；这类"参数化 + 自动演示"的活，正是旅拍置景、门店道具定制的痛点。</p>
+  <h3><span class="src hn">信号：DeepSeek 1214 · CUA</span>门店后台巡检小助手</h3>
+  <p class="sum"><b>做什么</b>：用 DeepSeek-V4.1-Flash-1214（开源权重可私有化、价格不变）配 computer use 框架，每天早晚自动登录美团 / 抖音商家后台，截图核对订单、评价、库存，异常才推微信。<b>信号</b>：CUA 刚在开源模型上升级（OSWorld 83.3），价格没涨——一个人维护 3–5 家店的后台，是最先能被替代的重复动作。</p>
 </div>
 <div class="card">
-  <h3><span class="src hn">Show HN</span><a href="https://github.com/Fibteq-Inc/Myrel" target="_blank">Myrel：把 Claude Code、Codex 和其他 coding CLI 装进一个工作台</a></h3>
-  <p class="sum"><b>做什么</b>：多 CLI 统一调度、会话与任务集中管理。<b>信号</b>：说明"一个人同时跑三四个编码 agent"已经是真实工作方式，缺的是调度层。做内部工具的话，这是现成骨架。</p>
+  <h3><span class="src hn">信号：Skydive 安全探针 · Netflix 博客</span>Agent 操作审计与一键回滚</h3>
+  <p class="sum"><b>做什么</b>：给用 computer-use 的团队做一层"行车记录仪"：录下 agent 每次点击/输入/截图，付款、发消息等敏感动作强制二次确认，出错可回放并回滚。<b>信号</b>：OpenAI 给 Skydive 上了激活探针 + 第二推理系统；Netflix 刚发博客讲生产环境怎么隔离、观测、控制 AI 智能体。</p>
 </div>
-<div class="card">
-  <h3><span class="src hn">Show HN</span><a href="https://trypointy.online" target="_blank">Pointy：在 Mac 上"指着任何东西"直接问 GPT 或 Claude</a></h3>
-  <p class="sum"><b>做什么</b>：屏幕任意区域取词/取图，一键送进模型。<b>信号</b>：把 AI 从"打开一个聊天框"变成"零摩擦的浮层"，这是入口之争的小切口，也最适合抄成自己的日常工具。</p>
-</div>
-<p class="sum" style="font-size:12.5px;color:#7f88ad">（BuilderPulse 今日无报告，以上来自 HN Show HN。）</p>
+<p class="sum" style="font-size:12.5px;color:#7f88ad">（BuilderPulse 今日无报告，以上基于当日一手信号。）</p>
 </section>
 
 <section>
 <h2>📡 行业情报雷达</h2>
 <div class="radar">
   <ul>
-    <li><span class="lv">🔴</span><b>Nvidia Groq 3 LPX 在量子纠错上取得突破</b> — 官方博客原文，纠错开销显著下降，是量子实用化的关键一格。</li>
-    <li><span class="lv">🔴</span><b>Etched 估值 400 亿美元</b> — Khosla 领投，Transformer 专用推理芯片被重新定价。</li>
-    <li><span class="lv">🔴</span><b>美国联邦公报落地量子与半导体关键技术出口管制</b> — 具体清单生效，影响设备与零组件流向。</li>
-    <li><span class="lv">🟡</span><b>AI Hulud：针对 AI agent 的活跃恶意活动正在扩散</b> — 攻击面从"人"转到"agent 的凭证与工具链"，装 agent 前先想权限。</li>
-    <li><span class="lv">🟡</span><b>WSJ：用"一毫秒测试"卡住 Nvidia 芯片流入中国</b> — 靠延迟指纹识别芯片型号，执行层面在收紧。</li>
+    <li><span class="lv">🔴</span><b>SpaceX 谋求发射次数翻四倍，公园官员担忧野生动物</b> — 火箭高频发射与博卡奇卡州立公园生态保护正面冲撞，审批会越来越难。</li>
+    <li><span class="lv">🔴</span><b>Launch HN: AgentJam（YC W25）</b> — 让 agent 与网页上任意 agent 对话；agent-to-agent 的"通信层"开始有人下注。</li>
+    <li><span class="lv">🟡</span><b>白宫幕僚帮特朗普安抚黄仁勋与英伟达</b> — 政策层与公司治理的拉扯还在继续，英伟达仍处高压区。</li>
+    <li><span class="lv">🟡</span><b>TSMC 目标 2029 年 AI 内存带宽提升 830 倍</b> — 3D 堆叠 SRAM + 24 层 HBM5E，路线图直接指向 agent 推理的内存墙。</li>
+    <li><span class="lv">🟡</span><b>Netflix 技术博客：隔离、观测与控制 AI 智能体</b> — 生产级 agent 治理开始有可抄的工程实践。</li>
   </ul>
 </div>
 <div class="card" style="margin-top:12px">
-  <p class="sum"><b>趋势观察</b>：agent 生态正在被两股力量同时拉扯——一边是平台化（Google 把助手塞进工作流、多 CLI 工作台冒出来），一边是安全化（恶意活动、芯片管制、权限审计）。明年能活下来的 agent 产品，大概率是"权限收得很窄、但能长期跑"的那一类。</p>
+  <p class="sum"><b>趋势观察</b>：一头是 agent 互联（AgentJam、MCP 群聊），一头是"隔离、观测、控制"变成生产刚需（Netflix 博客、OpenAI 安全探针、AI 黑客攻击激增）。明年 agent 产品的分水岭，大概率是可控性，而不是榜单单分。</p>
 </div>
 </section>
 
 <footer>
   小鸡AI早报 · 每日8点准时送达<br>
   看板（手机可直接打开，含语音）：<a href="https://chupiandazi.cn/briefing/">https://chupiandazi.cn/briefing/</a><br>
-  语音版约 5 分半
+  语音版约 5 分半 · 数据源：MIT 科技评论 / 量子位 / 36氪 / Hacker News / 官方博客 · 2026-12-15
 </footer>
 
 </div>
