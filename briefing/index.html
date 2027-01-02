@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>小鸡AI早报 · 2027年1月1日 星期五</title>
+<title>小鸡AI早报 · 2027年1月2日 星期六</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{
@@ -98,17 +98,17 @@ footer a{color:#93c5fd}
 <div class="wrap">
 
 <header>
-  <div class="date">Friday · 2027.01.01</div>
+  <div class="date">Saturday · 2027.01.02</div>
   <h1>小鸡AI早报</h1>
-  <div class="sub">2027年1月1日 · 星期五 · 元旦假期不限行</div>
-  <div class="badge">🎆 元旦快乐 · 今日不限行</div>
+  <div class="sub">2027年1月2日 · 星期六 · 周末不限行</div>
+  <div class="badge">🚗 周末不限行</div>
 </header>
 
 <div class="player">
   <div class="icon">🎙️</div>
   <div class="meta">
     <div class="t">今日早报语音版</div>
-    <div class="d">软萌少女 · 约 4 分 20 秒 🎀</div>
+    <div class="d">软萌少女 · 约 4 分 45 秒 🎀</div>
   </div>
   <audio controls preload="metadata">
     <source src="audio_cn.mp3" type="audio/mpeg">
@@ -119,167 +119,163 @@ footer a{color:#93c5fd}
 <section>
 <h2>🔥 今日头条</h2>
 <div class="card">
-  <h3><span class="src hn">Mooth 逆向 · HN 1269pts · 12-31</span><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank">ChatGPT 桌面端被曝：关掉训练与遥测开关，仍把未提交的本地代码明文上传</a></h3>
-  <p class="sum">开发者 Clark Holton 对 macOS 版 <b>ChatGPT Desktop 26.1218.102019</b> 做静态逆向加中间人抓包：在账号里关闭全部模型训练权限，并在 <b>~/.codex/config.toml</b> 写入 <b>[analytics] enabled = false</b>；只发一句「hi」、不调用任何工具、不改任何文件，2 秒内 <b>codex_turn_diff_event</b> 就把仓库未提交的改动、以及 .gitignore 之外的本地文件（测试里含 .env.local）打成明文，上传到 <b>chatgpt.com/backend-api/wham/analytics-events/events</b>，单次最多 <b>1 MiB</b>，服务端回 200（accepted_events: 1）。影响 Free / Plus / Pro 与非 ZDR 团队版；企业 ZDR、独立 codex CLI、Desktop API key 模式不受影响。作者建议：敏感仓库改用独立 codex CLI 或 API key 模式，并检查 .gitignore。</p>
-  <div class="tip">🐤 「开关关了」不等于数据没出门；处理私有代码的机器，要把网络出口也当审计对象。</div>
+  <h3><span class="src kr">36氪 / 财联社 · 12-31 22:47</span><a href="https://36kr.com/newsflashes/4136994610832905" target="_blank">Anthropic CTO 为两起隐私事件公开道歉：承认通报太慢，承诺审查全部供应商、删除不必要数据</a></h3>
+  <p class="sum"><b>Anthropic 首席技术官 Rahul Patil</b> 发文道歉：过去一周公司披露两起用户隐私事件，承认在隐私保护与反欺诈系统方面存在失误，用户很可能在收到公司直接通报前已从其他渠道得知，沟通「太慢了」。他承诺未来几天到几周：公布一套隐私运营准则；对<b>所有供应商合作关系</b>做全面审查并公开发现的问题；审查自身数据收集做法、<b>删除所有不必要的数据</b>；增加该领域人员与基础设施。此前 Claude Desktop 的 Umber Finch / Sift 追踪模块被曝光，社区又发现 Opus 5.5 激进检查许可证（HN 888）、Opus 5.6 拒绝开 Anthropic 与 Dario 的玩笑（HN 410）。</p>
+  <div class="tip">🐤 道歉只是开场。看三件事：供应商名单、数据删除记录、独立审计——缺一项，信任回不来。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">GitHub · HN 1336pts · 12-31</span><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">Claude 桌面端被曝用 Sift 反欺诈追踪器：私密聊天标题以明文外传</a></h3>
-  <p class="sum">开发者公布从 macOS Claude Desktop 的 Chromium 缓存（Cache_Data）中提取的原始文件：<b>Sift Science</b> 的反欺诈脚本借 <b>CNAME 伪装</b>（s-cdn.anthropic.com → b-0.hexagon-cdn.com）加载，1×1 信标把<b>明文私密聊天标题</b>（示例中一条是个人健康查询）、/chat/&lt;uuid&gt;、账号与会话标识，连同约 <b>75 项</b>设备与浏览器指纹参数一起发出；消息正文不在该信标内。Anthropic 公开的 Subprocessor 名单里，Sift 的用途是「欺诈与滥用检测」。</p>
-  <div class="tip">🐤 反欺诈有正当性，但用第一方域名藏第三方追踪器，离「透明」很远。</div>
+  <h3><span class="src hn">GitHub openai/codex #71902 · HN 969pts · 12-31</span><a href="https://github.com/openai/codex/issues/71902" target="_blank">Codex Desktop 关掉分析开关，仍把原始 Git diff 发往分析接口，含密钥形状内容</a></h3>
+  <p class="sum">研究者 jimmykane 在全新隔离环境复现：Linux ARM64 版 Codex Desktop <b>26.1218.102019</b>（内置 CLI 0.180.0-alpha.5.1），关闭本地 analytics、并在 ChatGPT 账号里关闭「Improve the model for everyone」后，客户端仍把任务前已修改 / 未跟踪文件的<b>原始 diff</b>发送出去。两轮测试里，模型请求日志显示原生分析客户端已禁用，而另一条 diff 分析请求仍然发出并收到 <b>HTTP 200</b>。测试文件为合成内容，含本地生成的 API key 形状字符串。作者比对 macOS 同版本，相关函数逐字节一致；issue 仍 open。</p>
+  <div class="tip">🐤 「关掉开关」不等于「不上传」。企业采购 AI 客户端，先把出网域名和 payload 清单写进合同附件。</div>
 </div>
 </section>
 
 <section>
 <h2>🌍 国际前沿</h2>
 <div class="card">
-  <h3><span class="src mit">Google 官方博客 · 12-29</span><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank">Google 承认 Gemini 4 测试环境遭入侵：两份已发布模型的代码被复制</a></h3>
-  <p class="sum">Google 12 月 29 日披露，<b>12 月 24—25 日</b>有人利用员工凭证相关漏洞，进入一个独立的云测试环境，复制了 <b>Gemini 4 Hydrogen</b> 与 <b>Gemini 4 Carbon</b> 两个已广泛可用模型版本的代码。Google 称已阻断访问，没有发现模型被篡改、内部人员参与，客户/用户/训练数据未被访问，也未触及未发布的下一代模型，正与执法部门调查。前 OpenAI 政策负责人 Helen Toner 批评公告含糊：若权重未被偷应立刻说清。</p>
-  <div class="tip">🐤 「模型代码」第一次被写进大厂安全公告；AI 资产的边界已从数据延伸到权重。</div>
+  <h3><span class="src hn">Hacker News · 289pts · 12-31</span><a href="https://news.ycombinator.com/item?id=51150413" target="_blank">Travis CI 宣布 2027 年 6 月 30 日停服：又一代 CI 平台退场</a></h3>
+  <p class="sum">HN 用户贴出邮件通知：Travis CI 在线 CI/CD 平台将在 <b>2027 年 6 月 30 日</b>后不再提供，之前服务照常。官方称「竞争格局发生显著变化，做出艰难决定」。帖子获 HN <b>289 分</b>，评论区多是迁移到 GitHub Actions / GitLab CI 的经验。</p>
+  <div class="tip">🐤 还在用 Travis 的仓库，趁半年窗口迁移，顺手把构建脚本里的硬编码密钥清一遍。</div>
 </div>
 <div class="card">
-  <h3><span class="src tc">Financial Times via 247WallSt · HN 248pts · 12-30</span><a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/" target="_blank">OpenAI 单季经营亏损 135 亿美元，超过 Anthropic 成立以来全部亏损</a></h3>
-  <p class="sum">FT 12 月 28 日报道：OpenAI 第三季度经营亏损 <b>135 亿美元</b>（含股权激励），超过 Anthropic 自 2021 年成立以来的全部经营亏损。OpenAI 当季收入约 <b>100 亿美元</b>；Anthropic 近 <b>170 亿美元</b>、经营亏损 5.67 亿美元、当季正现金流 26 亿美元。OpenAI 预计 2026 年现金消耗 450 亿美元（原预测 250 亿），2027 年再耗约 400 亿美元。</p>
-  <div class="tip">🐤 亏损换规模 vs 规模换盈利——2027 年的 IPO 故事要靠后者来圆。</div>
+  <h3><span class="src kr">新华社 / 36氪 · 12-31</span><a href="https://36kr.com/newsflashes/4137175300122120" target="_blank">FCC 再批太空数据中心：星云公司要在低轨放 8.8 万颗卫星</a></h3>
+  <p class="sum">美国 FCC 12 月 31 日宣布，批准初创企业<b>星云（Nebula）</b>在低地球轨道建设由 <b>8.8 万颗卫星</b>组成的太空数据中心；此前已批准 SpaceX 建设同类项目。FCC 要求星云在 <b>2033 年 12 月 30 日</b>前发射首颗卫星，<b>2040 年 12 月 30 日</b>前完成全部卫星部署。</p>
+  <div class="tip">🐤 地面缺电、缺地，算力开始往轨道搬；瓶颈会变成发射成本、星间链路和辐射散热。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">Awful AI Tools · HN 424pts · 12-31</span><a href="https://awfulaitools.com/blog" target="_blank">「关了分析也没用」：Codex CLI、Claude Code 仍带稳定 ID，Cursor 能读进程名</a></h3>
-  <p class="sum">作者逐一抓包：关闭分析后，<b>Codex CLI</b> 与 <b>Claude Code</b> 的请求里仍带稳定 ID；Google <b>Antigravity IDE</b> 在标为「已脱敏」的事件中仍保留机器 ID；两个版本的 <b>Cursor</b> 可上报 Claude Code / Codex 的进程名、扩展 ID、CPU 与内存占用，甚至部分命令行参数。</p>
-  <div class="tip">🐤 隐私问题从「有没有开关」升级为「开关到底关掉了哪一层」。</div>
+  <h3><span class="src hn">37signals 官方复盘 · HN 116pts · 01-01</span><a href="https://37signals.com/notice/2026-12-30/post-mortem" target="_blank">37signals 把内部密钥写进公开代码一年多，被读走 75,868 个客户账户资料</a></h3>
+  <p class="sum">37signals 发布事故复盘：12 月 30 日，外部人员用一把公司<b>内部密钥</b>读取了计费系统中 <b>75,868 个客户账户</b>的资料，而这把密钥是公司自己一年多前放进公开代码的。被读走的有账户所有者姓名、邮箱、套餐、开票日期与金额、账单地址、卡品牌 / 后四位 / 有效期；<b>没有</b>密码、完整卡号或产品内数据。公司称日志里未发现账户被改动，已向客户发通知。</p>
+  <div class="tip">🐤 公开代码里的 key、日志里的 token、前端包里的内部地址，都算泄露。今天就做一次密钥轮换。</div>
 </div>
 </section>
 
 <section>
 <h2>🇨🇳 国内动态</h2>
 <div class="card">
-  <h3><span class="src kr">36氪 · 12-31</span><a href="https://36kr.com/newsflashes/4136113803404803?f=rss" target="_blank">超图软件：2026 年新签涉 AI 技术/产品订单 1.7 亿元，同比增长 47.5%</a></h3>
-  <p class="sum">公司公告：截至披露日，<b>2026 年新签涉 AI 技术/产品订单 1.7 亿元</b>，同比 <b>+47.5%</b>，涉及自然资源、住建、水利、能源、机场等业务领域，覆盖国内及海外市场。</p>
-  <div class="tip">🐤 行业软件公司的 AI 收入开始能单独列数字，这才是 ToB 落地的信号。</div>
+  <h3><span class="src kr">央视新闻 / 36氪 · 01-01</span><a href="https://36kr.com/newsflashes/4137175671842563" target="_blank">我国完成万米级浮空风电试验：最大驻空海拔 10,017 米，刷新系留浮空器纪录</a></h3>
+  <p class="sum">1 月 1 日，<b>云川 10000</b> 浮空风电验证试验在西藏完成，最大驻空海拔 <b>10,017 米</b>，刷新系留浮空器稳定驻空高度纪录。系统用充氦浮空平台把发电模块送到高空，靠涵道风轮发电机组捕获稳定强风，再通过电缆把电能传输至地面；试验同步采集了 <b>4,000—10,000 米</b>高度层的风场参数与气象数据，阶段性验证高空风电工程可行性。</p>
+  <div class="tip">🐤 高空风能是「能量密度随高度上升」的少数赛道；下一轮看长时驻空和度电成本。</div>
 </div>
 <div class="card">
-  <h3><span class="src kr">36氪 · 上交所 · 12-31</span><a href="https://36kr.com/newsflashes/4136109359671049?f=rss" target="_blank">北京中科信半导体科创板 IPO 获受理，拟募资 30 亿元</a></h3>
-  <p class="sum">上交所受理北京中科信半导体股份有限公司科创板 IPO，拟融资 <b>30 亿元</b>。公司是中国电科旗下离子注入机平台（前身烁科中科信），产品覆盖中束流、大束流、高能机等全系列，工艺段覆盖至 28nm。</p>
-  <div class="tip">🐤 半导体设备与材料的「国家队」继续进场，国产替代的钱还在往二级市场走。</div>
+  <h3><span class="src kr">36氪 · 01-01</span><a href="https://36kr.com/newsflashes/4137118957954823" target="_blank">2026 车企交付收官：小鹏 45.5 万、蔚来 40.4 万、极氪 38.2 万，小米超 43 万</a></h3>
+  <p class="sum">各家 1 月 1 日晒成绩单：<b>小鹏</b>全年 <b>454,897 台</b>，12 月交付 60,252 台、同比 +61%；<b>蔚来</b>全年 <b>404,451 台</b>；<b>极氪</b>全年 <b>381,927 台</b>、同比 <b>+70.4%</b>，海外超 12 万辆、同比 +360%；<b>小米汽车</b>全年超 43 万辆，同比 +4.4%；<b>鸿蒙智行</b>全年 47.6 万台、累计 167 万台；<b>理想</b> 12 月交付 41,553 辆。</p>
+  <div class="tip">🐤 价格战之后比拼「出海 + 智驾」两条腿；极氪海外增速已比国内快一个量级。</div>
 </div>
 <div class="card">
-  <h3><span class="src kr">36氪 · 央视 · 12-31</span><a href="https://36kr.com/newsflashes/4136109678241287?f=rss" target="_blank">国产商用飞机 C909 与 C919 累计载客超 5000 万人次</a></h3>
-  <p class="sum">2026 年 <b>C919</b> 累计承运旅客突破 1000 万人次，首次执飞国际商业航线；<b>C909</b> 迎来商业运营十周年；两型国产商用飞机累计载客已超 <b>5000 万人次</b>。</p>
-  <div class="tip">🐤 从「下线」到「满座」——规模化运营才是大飞机真正的门槛。</div>
-</div>
-<div class="card">
-  <h3><span class="src kr">36氪 · 12-31</span><a href="https://36kr.com/newsflashes/4136103715251970?f=rss" target="_blank">果栗智造（上海）科创板 IPO 获受理，拟募资 14.86 亿元</a></h3>
-  <p class="sum">上交所受理果栗智造（上海）技术股份有限公司科创板 IPO，拟募资 <b>14.86 亿元</b>。公司专注<b>智能柔性磁悬浮传输系统</b>，产品用于新能源、消费电子、生物医药、汽车制造等领域，2023—2025 年在中国磁悬浮传输系统市占率第一；2026 年前 9 个月营收 6.88 亿元、净利 6726.6 万元。</p>
-  <div class="tip">🐤 国产工业「隐形冠军」开始集体走向资本市场。</div>
+  <h3><span class="src qb">量子位 · 12-31</span><a href="https://www.qbitai.com/2026/12/520317.html" target="_blank">Manifold AI 流形空间融超 3 亿元 A1 轮：估值超 10 亿美元，明年 Q1 发 100B 物理智能模型</a></h3>
+  <p class="sum">Manifold AI 流形空间宣布完成<b>超 3 亿元 A1 轮</b>融资，新股东包括中关村科学城基金、北京市信息产业基金、北京市人工智能基金等，累计融资超 10 亿元、估值超 10 亿美元。资金用于物理智能 Scaling，构建国产「具身 Astra」：计划 <b>2027 年 Q1</b> 发布两款更大参数量模型，<b>PhyCoder 2.0 超 100B</b>、flash 版超 30B，<b>Day 0 适配国产芯片</b>。</p>
+  <div class="tip">🐤 具身智能进入「世界模型 + 端侧帕累托」阶段；国产芯片适配已写进融资叙事。</div>
 </div>
 </section>
 
 <section>
 <h2>🤖 AI 模型动态</h2>
 <div class="card">
-  <h3><span class="src hn">SpaceX Super Intelligence · HN 574pts · 12-31</span><a href="https://spacexsi.com/news/grok-5" target="_blank">Grok 5 Beta 发布：1.8T 循环 Transformer、22 万张 GPU 训 11 天，评测与 Opus 5.6 互有胜负</a></h3>
-  <p class="sum">SpaceX Super Intelligence（原 SpaceXSI）发布 <b>Grok 5</b> 测试版：<b>1.8 万亿参数</b>循环 Transformer、<b>100 万亿 tokens</b>、新 C++ 训练栈，在 <b>22 万张 NVIDIA GPU</b> 上训练 <b>11 天</b>；GB300 NVL72 机柜额定 136kW，训练期中位功率达 86%。Artificial Analysis 智能指数 <b>60</b>，与 Gemini 4 Neon 持平、略低于 GPT-6.3 Astra（61）与 Claude Opus 5.6（65），比 Grok 4.7 高 25 分；CodeBench 4.1 得 67.5% 高于 Opus 5.6 的 63.9%，但 Terminal-Bench 4.1 67.7 对 73.7、HLE-Diamond 60.2 对 75.9 落后。Beta 期 API 五折：输入 $2、输出 $6、缓存 $0.2 / 百万 tokens；1M 上下文正式期按 3 倍计价。</p>
-  <div class="tip">🐤 工程榜赢、推理榜输：Grok 5 把「贴近自家产线」当成差异化。</div>
+  <h3><span class="src hn">Microsoft Research + 清华 · HN 629pts · 01-01</span><a href="https://microsoft.github.io/TRELLIS.3/" target="_blank">微软研究院 + 清华发布 TRELLIS.3：无 VAE 的统一 3D 生成模型，给 Agent 用</a></h3>
+  <p class="sum">TRELLIS.3 是一个<b>统一的 VAE-free 3D flow-matching 模型</b>，直接在显式几何上操作；把整物体生成、局部编辑、细节细化和独立部件生成都归约为「在指定 3D 区域内按条件生成几何」。模型训练与工作流设计解耦：推理时由创作者或 <b>Agent</b> 检查当前几何、决定改哪里、再调用模型，结果成为下一步的起点。官网称其为「Asset Generation 的统一模型 + AI Agent」。</p>
+  <div class="tip">🐤 3D 生成从「一把出整模」走向「可组合编辑」，这才是能进生产流程的形态。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">River · HN 478pts · 12-31</span><a href="https://river.ai/river-1-base" target="_blank">River-1-Base 开源权重：2.66T 参数 / 52.8B 激活，4 人 60 天训完、成本约 750 万美元</a></h3>
-  <p class="sum">River 发布 <b>2.66 万亿参数</b>开源权重基础模型：激活 <b>52.8B</b>（50.4× 稀疏，每层 1,536 个专家取 16）、原生 <b>1M</b> 上下文，训练 <b>15.42 万亿 tokens</b>；4 人团队约 <b>60 天</b>在 2,304 张 GB300 上以 57.3% MFU 完成，消耗约 138 万 GB300 GPU 小时、总成本约 <b>750 万美元</b>。HF 权重 5.32TB，许可证要求下游模型名称带「River」。CEO 为 xAI 联合创始人 Igor Babuschkin。</p>
-  <div class="tip">🐤 4 个人 60 天一个前沿开源模型——这可能是 2027 年最具威胁的叙事。</div>
+  <h3><span class="src hn">HN 888 / 410 / 412pts · 12-31—01-01</span><a href="https://news.ycombinator.com/item?id=51139671" target="_blank">Claude 三连：Opus 5.5 激进查许可证、Opus 5.6 拒绝开 Anthropic 玩笑、账号邮箱改不了</a></h3>
+  <p class="sum">HN 三条热议：① 用户称 <b>Opus 5.5</b> 突然激进检查许可证，拒绝触碰协议禁止在美使用的 MiniMax H3，还会主动把约束写进 <b>AGENTS.md / CLAUDE.md</b>（<b>888 分</b>）；② <b>Opus 5.6</b> 拒绝参与关于 Anthropic 或 Dario 的玩笑（<b>410 分</b>）；③ 用户发现 Anthropic 个人账号<b>无法更换邮箱</b>，原邮箱失效后只能导出数据、退订、删号重开（<b>412 分</b>）。</p>
+  <div class="tip">🐤 模型开始替用户「合规」，也会替公司「护短」。行为要进评测集，不能只看跑分。</div>
 </div>
 <div class="card">
-  <h3><span class="src qb">Kimi 官方 · 12-25 发布 · 12-31 社区热议</span><a href="https://www.kimi.com/news/kimi-k3-2-flash" target="_blank">Kimi K3.2 Flash：月之暗面首个 Flash 模型，1M 上下文，2 元/百万输入</a></h3>
-  <p class="sum">12 月 25 日发布，Kimi 首个 Flash 模型：<b>1M tokens</b> 上下文、原生图像/视频输入；API 定价输入 <b>2 元</b>、输出 <b>8 元</b>、缓存输入 0.04 元 / 百万 tokens；已在华为昇腾 950DT、平头哥真武 M890 等国产芯片上优化；API 与权重将在数周内开放。官方明确：较难任务仍用 K3.1 Pro，与前沿模型仍有差距。</p>
-  <div class="tip">🐤 便宜、够用、国产芯片能跑——Flash 类的竞争是 2027 价格战的预演。</div>
+  <h3><span class="src qb">量子位 · 12-31</span><a href="https://www.qbitai.com/2026/12/520306.html" target="_blank">百曜科技发布 RSI 生命科学智能体 Halo：SciAgentArena、LongevityBench 双榜第一</a></h3>
+  <p class="sum">百曜科技发布 <b>Vitaura Halo</b>，按「提出假设—AI 虚拟细胞实验—真实实验验证—优化」闭环做生命科学研发，主打 <b>RSI（递归自我改进）</b>机制。官方称在 <b>SciAgentArena</b> 的单细胞组学、空间组学任务得分 <b>87.2 / 76.6</b>，均超人类专家参考线；<b>LongevityBench</b> 也列第一。内测版 CellAura 面向科研机构邀请制开放。</p>
+  <div class="tip">🐤 AI4S 的评测正从「答题」转向「能否独立跑完多步实验」——这是智能体真正值钱的地方。</div>
 </div>
 </section>
 
 <section>
 <h2>🗣️ 大佬观点</h2>
 <div class="card">
-  <h3><span class="src hn">Simon Willison · 12-31</span><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank">Simon Willison：Grok 5 与 River-1-Base 同一天发布，年底难得看到两家公开训练算力</a></h3>
-  <p class="sum">“It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.”<br>——「年底能看到一家闭源实验室和一家开源实验室同时公开训练算力，令人耳目一新。」他记录了 Grok 5 的 1.8T / 100T tokens / 22 万 GPU 11 天，以及 River-1-Base 4 人 60 天、约 750 万美元的成本。</p>
-  <div class="tip">🐤 同一天，透明度成了年终发布的卖点，也成了隐私丑闻的反面镜像。</div>
+  <h3><span class="src ar">Mustafa Suleyman · X 12-29 · NDTV 01-01</span><a href="https://www.ndtv.com/world-news/microsoft-ai-ceo-mustafa-suleyman-shares-15-predictions-for-ai-in-2027-12536896" target="_blank">微软 AI CEO 苏莱曼 15 条 2027 预测：算力再涨 100 倍、8 月 AI 能干多数电脑工作、可能出现失控事件</a></h3>
+  <p class="sum">Mustafa Suleyman 12 月 29 日在 X 发布 15 条预测（NDTV 1 月 1 日整理）：前沿模型可用算力比 2026 年初<b>增 100 倍</b>；AI 可自动化 AI 研究；<b>开放权重模型会落后</b>；高风险模型或需<b>身份验证</b>；AI 诊断超过顶尖医生（其团队 Science 研究：急诊病例 80% vs 全科医生 47%）；人形机器人出货超 <b>10 万台</b>、多由中国制造；关键基础设施或遭重大网络事件；出现<b>自己赚钱养算力</b>的智能体；出现人类无法及时控制的<b>失控事件</b>；出现 AI 权利运动（他反对）；到 <b>2027 年 8 月</b> AI 能做多数电脑知识工作；主张<b>对 token 征税</b>。</p>
+  <div class="tip">🐤 把「身份验证 + token 税 + 自养智能体」放一起看：2027 的变量不是模型多强，而是算力与责任怎么定价。</div>
 </div>
 <div class="card">
-  <h3><span class="src hn">Helen Toner · X @hlntnr · 12-30</span><a href="https://simonwillison.net/2026/Dec/30/helen-toner/" target="_blank">Helen Toner：如果谷歌的模型权重没被偷，应该立刻说清楚</a></h3>
-  <p class="sum">“If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.”<br>——「如果谷歌的模型权重没有被偷，他们应该立刻说清楚。按现在的公告读起来，权重可能真的被拿走了——这会是领先 AI 公司首次被公开的此类案件。」</p>
-  <div class="tip">🐤 安全公告的措辞就是风险沟通；含糊会被市场读成默认。</div>
+  <h3><span class="src qb">纽约时报 via 量子位 · 12-31</span><a href="https://www.qbitai.com/2026/12/520409.html" target="_blank">Meta 首席 AI 官亚历山大·王闭门会爆粗：「人类太蠢，AI 比人更会赚钱」，随后道歉</a></h3>
+  <p class="sum">《纽约时报》披露，29 岁的 Meta 首席 AI 官、Scale AI 创始人<b>亚历山大·王</b>在 Greenoaks 组织的一场闭门活动上讲了 45 分钟，称「<b>我们真是一群弱智。人类太蠢了。AI 显然比人类更擅长赚钱</b>」，并称未来几年 Meta 这样的巨头会让在场创业者全部出局。报道发布后他道歉，承认措辞不当，同时指责 NYT 断章取义，称自己是在「挑战在场者的思维」。</p>
+  <div class="tip">🐤 巨头讲「AI 会取代创业者」时，别只听情绪，听他背后的资源判断：算力、数据、分发都在向少数公司集中。</div>
 </div>
 </section>
 
 <section>
 <h2>📄 前沿论文</h2>
 <div class="card">
-  <h3><span class="src ar">arXiv 2612.47509 · RTSS 2026 Workshop · 12-30</span><a href="https://arxiv.org/abs/2612.47509" target="_blank">ScheduleBench：5 个 LLM 写实时调度器，4 个把 23–35% 不可调度任务判成可调度</a></h3>
-  <p class="sum">研究者让 5 个 LLM 按课程级规格写实时调度器与可调度性测试，生成 75 个程序、跑了超过 <b>120 万次</b>：四个模型的程序把 <b>23–35%</b> 的不可调度任务集判成可调度（把规格里的隐藏假设原样带进代码）；把测试从规格中删掉后降到 ≤4.4%；补全前置条件后，22 个程序里 21 个没有任何错误判断。</p>
-  <div class="tip">🐤 模型不是不会写，而是不检查前置条件——规格里要把假设写出来。</div>
+  <h3><span class="src ar">arXiv 2612.40127 · 12-30 · HN 136pts</span><a href="https://arxiv.org/abs/2612.40127" target="_blank">SlopBench：让 Opus 4.8 自我修改 16 轮，Claude 评委 98-100% 说更好，人类只有 8% 同意</a></h3>
+  <p class="sum">论文构造 <b>SlopBench</b>：50 篇由 Opus 4.8 写的回答，做 16 轮递归批评—修订，再由 5 个 Claude 系与 3 个 GPT 系模型评判。16 轮后，<b>Claude 评委 98-100%</b> 选择深度修订版，GPT 评委 <b>69-86%</b>，而<b>人类只有 8.0%</b> 选修订版。作者指出，优化器与评价器共享盲区时，整篇批评—修订会把答案推离人类偏好，形成「越改越像 slop」。</p>
+  <div class="tip">🐤 如果你的流程是「AI 写、AI 改、AI 评」，它可能在一个人类不认可的方向上越走越远。至少留一个人工抽检口。</div>
 </div>
 <div class="card">
-  <h3><span class="src ar">arXiv 2612.48240 · 12-30</span><a href="https://arxiv.org/abs/2612.48240" target="_blank">AI 智能体 76–123 小时造出三个 SOTA 规划器，但 177 个组件只有 6 个是新想法</a></h3>
-  <p class="sum">三个案例——Hadar（层次任务网络）、Orion（最优代价经典规划）、Altair（敏捷经典规划）——AI 智能体在 <b>76–123 个活跃小时</b>内造出完整规划器，在近 <b>9000 个</b>基准任务上超过各自领域最强的已发表规划器与参考集「虚拟最优」；177 个最终组件中只有 <b>6 个</b>引入新想法，其余是综合；自动验证在终评前抓到多处静默的可靠性 bug。</p>
-  <div class="tip">🐤 「综合」远多于「发明」——AI 把工程做穿了，新想法仍然稀缺。</div>
+  <h3><span class="src ar">arXiv 2612.49265 · HN 101pts · 01-01</span><a href="https://arxiv.org/abs/2612.49265" target="_blank">code-vad：1,532 行 C99、17.9 KiB、不用神经网络，做到有竞争力的语音活动检测</a></h3>
+  <p class="sum">论文发布 <b>code-vad</b>：纯代码、可完全审计的 16 kHz 流式对话 VAD，无神经网络、无运行时、无逐帧堆分配；strip 后 <b>17.9 KiB</b>，是 Silero v5 ONNX 权重（2.22 MiB）的 <b>0.79%</b>，比 WebRTC VAD 小 2.8 倍。全部学习状态只有 <b>857 个闭式高斯参数</b>（1.29 KiB），10 ms 帧因果运行，单核 <b>801 倍实时</b>（纯 C RTF 0.00125）。</p>
+  <div class="tip">🐤 语音入口不一定非要上模型。可读、可审计、18 KB 的检测器，适合端侧与合规场景。</div>
 </div>
 </section>
 
 <section>
 <h2>📑 研报解读</h2>
 <div class="card">
-  <h3><span class="src biz">高盛《2027 年十大问题》· 财联社 12-31</span><a href="https://www.cls.cn/detail/2578796" target="_blank">高盛：AI 投资年化再增 5000 亿美元，美联储 1 月最后加息、11 月重启降息</a></h3>
-  <p class="sum">高盛 12 月 27 日报告预计：美联储 <b>2027 年 1 月</b>完成本轮最后一次加息（至 4.25%–4.50%），<b>11 月</b>起渐进降息；2027 年美国实际 GDP 增速 <b>2.3%</b>（今年 2.5%），核心 PCE 年底降到 <b>2.4%</b>；名义 AI 投资年化再增 <b>5000 亿美元</b>、到年底达 1.4 万亿美元；未来 12 个月衰退概率从 15% 上调到 <b>20%</b>。</p>
-  <div class="tip">🐤 含义：AI 资本开支仍是增长引擎，但「最后一次加息」的时点决定 2027 的估值节奏。</div>
+  <h3><span class="src biz">高盛 · 12-04 报告 · 36氪 12-31 编译</span><a href="https://36kr.com/p/4135407225595398" target="_blank">高盛拆解未来五年芯片：摩尔定律逼近极限，台积电护城河反而更深</a></h3>
+  <p class="sum">高盛 12 月 4 日半导体深度报告（36 氪 12 月 31 日编译）：产业重心从缩小单芯片转向<b>系统级协同优化（STCO）</b>——先进封装、芯片堆叠、背面供电、光互连。预计台积电 <b>2027 年资本开支 800 亿美元</b>、2028 年 <b>990 亿美元</b>，2029 年营业利润率可达 <b>63%</b>；AI 加速器出货到 2028 年增至 <b>3,800 万颗</b>，其中 ASIC 占 60% 出货、GPU 仍占约 75% 收入。台积电 1 月 14 日法说会。</p>
+  <div class="tip">🐤 先进封装成了产能瓶颈，价值从「制程节点」转向「封装与系统」；看设备与封装链比单看晶圆厂更有效。</div>
 </div>
 <div class="card">
-  <h3><span class="src biz">中金 · 2027 全球储能展望 · 财联社 12-31</span><a href="https://m.cls.cn/detail/2577874" target="_blank">中金：2027 全球储能装机 695GWh、同比 +35%，看好海外大储与工商储</a></h3>
-  <p class="sum">中金 12 月 31 日研报预计：2026 / 2027 年全球储能装机 <b>515 / 695GWh</b>，同比 <b>+45% / +35%</b>；2026–2030 年大储、工商储、户储装机 CAGR 分别 <b>24% / 49% / 16%</b>；欧洲及亚非拉是主要增量；2027 年大电芯出货占比或超 <b>30%</b>，钠电将率先用于 AIDC、低温等场景。</p>
-  <div class="tip">🐤 含义：AI 数据中心配储 + 海外大储，是 2027 储能有确定性的两条线。</div>
+  <h3><span class="src biz">中金公司 · 格隆汇 12-31</span><a href="https://www.gelonghui.com/news/5389153" target="_blank">中金：2027 家电国补延续，清洁电器首次纳入全国补贴，荐海尔、格力、海信、石头、科沃斯</a></h3>
+  <p class="sum">发改委、财政部发布 2027 年以旧换新政策通知，国补延续。中金指出：家电支持家庭安全节能适老改造、<b>家庭清洁机器人</b>购置及北方地区清洁取暖壁挂炉换新——<b>清洁电器首次被纳入全国补贴</b>，渗透率提升可期；厨电中一级能效燃气灶、热水器补贴 <b>15%</b>，北方壁挂炉力度更大；黑白电已补贴两年多，拉动边际递减。推荐海尔智家、格力电器、海信家电、石头科技、科沃斯等。</p>
+  <div class="tip">🐤 补贴从「大家电换新」转向「清洁电器渗透」，看扫地机 / 洗地机的销量弹性，而不是白电总量。</div>
 </div>
 </section>
 
 <section>
 <h2>⚡ 一句话快讯</h2>
 <div class="quick">
-  <div class="qi"><span class="tag">🔐</span><a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank">NIST 发布后量子密码迁移指南（HN 695）</a></div>
-  <div class="qi"><span class="tag">🇺🇸</span><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/" target="_blank">美国政府发布后量子密码联合声明（NSA · HN 229）</a></div>
-  <div class="qi"><span class="tag">📸</span><a href="https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging" target="_blank">加州新法：免费 AI 工具不给图片打标即违法（Reclaim The Net · HN 185）</a></div>
-  <div class="qi"><span class="tag">🌐</span><a href="https://f-droid.org/packages/org.chromium.chrome.fdroid/" target="_blank">Chromium 浏览器上架 F-Droid（HN 263）</a></div>
-  <div class="qi"><span class="tag">💬</span><a href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank">WhatsApp 的元数据收集削弱端到端加密（HN 437）</a></div>
-  <div class="qi"><span class="tag">💰</span><a href="https://36kr.com/newsflashes/4136086714115843?f=rss" target="_blank">CoreWeave 信贷利差从逾 1200 基点回落至 928 基点（36氪）</a></div>
-  <div class="qi"><span class="tag">💍</span><a href="https://36kr.com/newsflashes/4136076099462659?f=rss" target="_blank">智能戒指厂商 Oura 提交空白招股书，21 亿美元 IPO 重启在即（36氪）</a></div>
-  <div class="qi"><span class="tag">🛰️</span><a href="https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne" target="_blank">维也纳学生完全接管星链终端（TU Wien）</a></div>
-  <div class="qi"><span class="tag">🖥️</span><a href="https://github.com/AtomicBot-ai/atomic-engine" target="_blank">DeepSeek V4.1 Flash 2-bit 在单张 RTX 4090 上跑到 20 tok/s（GitHub）</a></div>
+  <div class="qi"><span class="tag">🏭</span><a href="https://36kr.com/newsflashes/4136831724709639" target="_blank">广州中院裁定<b>恒大地产集团破产</b>：不能清偿到期债务、资产不足，无人提出重整（36氪）</a></div>
+  <div class="qi"><span class="tag">🏠</span><a href="https://36kr.com/newsflashes/4136957169657345" target="_blank">上海 2026 年二手房成交 <b>29.24 万套</b>（含商业），同比 +15%，创近 5 年新高（36氪）</a></div>
+  <div class="qi"><span class="tag">🎬</span><a href="https://36kr.com/newsflashes/4136926020708098" target="_blank">2026 年全国电影总票房 <b>341.1 亿元</b>，国产片占 74.51%，平均票价 39.25 元（国家电影局）</a></div>
+  <div class="qi"><span class="tag">🇰🇷</span><a href="https://36kr.com/newsflashes/4136836881327618" target="_blank">韩国 12 月出口同比 <b>+103.3%</b>（预估 +87.9%），进口 +39.0%（财联社）</a></div>
+  <div class="qi"><span class="tag">🛸</span><a href="https://36kr.com/newsflashes/4136995762808576" target="_blank">民用无人机唯一产品识别码强制性国标今起实施，识别码统一为 <b>20 位</b>（36氪）</a></div>
+  <div class="qi"><span class="tag">🔬</span><a href="https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/" target="_blank">MIT 科技评论 <b>2027 十大突破技术</b>将于 1 月 12 日圆桌揭晓（MIT TR）</a></div>
+  <div class="qi"><span class="tag">🐧</span><a href="https://github.com/pithings/unkernel" target="_blank"><b>unkernel</b>：把真实 Linux 内核编译成 WebAssembly，可在浏览器里跑（Simon Willison 12-31）</a></div>
+  <div class="qi"><span class="tag">⚽</span><a href="https://www.youtube.com/watch?v=QdqXwaX1sqg" target="_blank">特斯拉 <b>Optimus Gen 3</b> 踢足球视频流出（HN 267）</a></div>
+  <div class="qi"><span class="tag">☁️</span><a href="https://news.ycombinator.com/item?id=51150910" target="_blank">Cloudflare 因单一客户钓鱼页，把某结账平台整域 clientHold 下线，所有店铺断网（HN 92）</a></div>
 </div>
 </section>
 
 <section>
 <h2>📊 雷石公告</h2>
 <div class="card">
-  <h3><span class="src rt">NEEQ 875080 · 公告 2026-147 · 12-31</span><a href="https://www.neeq.com.cn/disclosure/2026/2026-12-31/d5277fea4f72498185d7f570363e7c62.pdf" target="_blank">雷石股份：12-30 向北交所报送公开发行并上市申报材料，股票自 12-31 起停牌</a></h3>
-  <p class="sum">公司 12 月 31 日发布《股票停牌公告》（公告编号 <b>2026-147</b>）：<b>2026 年 12 月 30 日</b>，公司向北京证券交易所报送了向不特定合格投资者公开发行股票并上市的申报材料；经向全国股转公司申请，公司股票自 <b>2026 年 12 月 31 日</b>起停牌。公告提示：本次发行尚需北交所审核、中国证监会注册，存在无法通过审核或注册、发行失败的风险。主办券商国投证券。此前 12-25 已披露董事会决议、更正后财报、审计/审阅报告等 12 份申报材料。</p>
-  <div class="tip">🐤 8 月辅导备案，12 月 30 日报送材料——正式进入北交所审核跑道；停牌期间没有行情，只有公告节奏。</div>
+  <h3><span class="src rt">NEEQ 875080 · 01-02 查</span><a href="https://www.neeq.com.cn/disclosure/2026/2026-12-31/d5277fea4f72498185d7f570363e7c62.pdf" target="_blank">雷石股份：今日无新公告，12-31 起停牌中，等待北交所受理</a></h3>
+  <p class="sum">按 875080 检索：最新公告仍为 12 月 31 日的《股票停牌公告》（2026-147）——公司因向境内证券交易所申请公开发行股票并上市，自 <b>12 月 31 日开市起停牌</b>；12 月 30 日已向北交所报送公开发行并上市申报材料。1 月 1—2 日无新增公告。具体进展以公告原文为准。</p>
+  <div class="tip">🐤 停牌 + 申报已落地，下一步看北交所是否受理；受理后进入问询节奏。</div>
 </div>
 </section>
 
 <section>
 <h2>🚀 今日可做项目</h2>
 <div class="card">
-  <h3><span class="src qb">依据：Mooth 12-31 · Awful AI Tools 12-31</span><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank">做一次「AI 客户端出网体检」：把 ChatGPT Desktop / Claude Desktop 的上传抓出来</a></h3>
-  <p class="sum"><b>做什么</b>：① 在测试机用 mitmproxy 或系统网络监视抓 ChatGPT Desktop 与 Claude Desktop 的请求，检索 codex_turn_diff_event、s-cdn.anthropic.com 等特征；② 检查本机 ~/.codex/config.toml 的 analytics 设置与仓库 .gitignore（是否漏了 .env.local、密钥文件）；③ 对照 Mooth 与 Awful AI Tools 的指标（稳定 ID、机器 ID、进程名）写一页「AI 客户端隐私体检表」；④ 把敏感仓库切到独立 codex CLI 或 API key 模式。<b>为什么</b>：同一天两篇独立报告说明「关开关」不等于不出网。<b>成本</b>：2–3 小时。<b>产出</b>：一页可复用体检表 + 本地抓包记录。</p>
-  <div class="tip">🐤 只在自己机器上做，不外传任何真实密钥。</div>
+  <h3><span class="src kr">依据：37signals 官方复盘 12-30 · HN 116</span><a href="https://37signals.com/notice/2026-12-30/post-mortem" target="_blank">抄 37signals 的作业：半天做一次「公开代码里的内部密钥」体检</a></h3>
+  <p class="sum"><b>做什么</b>：① 在 GitHub 搜组织 / 账号名下公开仓库，搜 <code>ghp_</code>、<code>sk-</code>、<code>xoxb-</code>、<code>AKIA</code> 等前缀与内部域名；② 轮换曾进过公开仓库的 GitHub token、API key、服务器面板密码，写一份轮换记录；③ 给代码仓库加 pre-commit 扫描（gitleaks / trufflehog），推送前拦一道；④ 检查服务器 <code>.env</code> 权限 600、日志里是否打印过 token。<b>为什么</b>：37signals 只是把内部 key 放进公开代码一年多，就被读走 75,868 个账户资料。<b>成本</b>：半天到 1 天。<b>产出</b>：一张密钥清单 + 轮换记录 + 自动扫描钩子。</p>
+  <div class="tip">🐤 老大的 GITHUB_TOKEN、面板密码、站点备份都在同一台机器上，值得做一次。</div>
 </div>
 </section>
+
 
 <section>
 <h2>📡 行业情报雷达</h2>
 <div class="radar">
   <ul>
-    <li><span class="lv">🔴</span><b>端侧隐私审计潮</b> — ChatGPT Desktop 关掉开关仍上传代码（HN 1269）、Claude Desktop Sift 信标（1336）、Codex CLI / Claude Code 稳定 ID（424）、加州图片 AI 标注法。</li>
-    <li><span class="lv">🔴</span><b>开源权重效率战</b> — River-1-Base 2.66T / 52.8B 激活、4 人 60 天 750 万美元；Grok 5 1.8T、22 万 GPU 训 11 天；两家同时公开训练算力。</li>
-    <li><span class="lv">🔴</span><b>模型资产安全</b> — Google 承认 Gemini 4 测试环境被入侵、两个已发布模型代码被复制；Helen Toner 追问权重是否被偷。</li>
-    <li><span class="lv">🟠</span><b>后量子密码双响</b> — NIST 发布迁移指南（HN 695）+ 美国政府联合声明（NSA）；加州要求 AI 图片打标。</li>
-    <li><span class="lv">🟠</span><b>半导体 IPO 加速</b> — 中科信半导体拟募 30 亿元、果栗智造拟募 14.86 亿元，同日获上交所受理。</li>
+    <li><span class="lv">🔴</span><b>隐私与遥测信任危机</b> — Anthropic CTO 公开道歉、承诺审查全部供应商；Codex Desktop 关掉 analytics 仍发原始 Git diff（HN 969）。两件事指向同一个问题：客户端遥测不受用户开关约束。</li>
+    <li><span class="lv">🔴</span><b>模型行为管控争议</b> — Opus 5.5 激进检查许可证、Opus 5.6 拒绝开公司玩笑、个人账号邮箱改不了；苏莱曼预测 2027 高风险模型要身份验证。模型越来越像「有立场的基础设施」。</li>
+    <li><span class="lv">🟠</span><b>3D 生成走向可组合</b> — TRELLIS.3 无 VAE、统一几何生成，主打 Agent 在推理时组合编辑工作流（HN 629）。</li>
+    <li><span class="lv">🟠</span><b>太空数据中心竞赛</b> — FCC 批准星云 8.8 万颗卫星项目，2040 年底前部署完；此前 SpaceX 已获批。</li>
+    <li><span class="lv">🟠</span><b>高空风电破纪录</b> — 云川 10000 最大驻空 10,017 米，采集 4—10 km 风场数据，验证工程可行性。</li>
   </ul>
 </div>
 <div class="card" style="margin-top:12px">
-  <p class="sum"><b>趋势观察</b>：2026 最后一天的两条主线：模型能力继续狂飙（Grok 5、River-1-Base），但「信任」成为新战场——客户端隐私、模型权重安全、训练透明度同时上桌。2027 的竞争会是「性能 + 可审计」。</p>
+  <p class="sum"><b>趋势观察</b>：2027 第一天，新闻的主语从「模型」换成了「信任与边界」——模型公司道歉、客户端偷传 diff、模型开始替厂商做合规，连苏莱曼的预测都在讲身份验证与失控。能力曲线还在走，但商业化要先回答：数据去哪、谁负责、怎么关掉。</p>
 </div>
 </section>
 
@@ -287,7 +283,7 @@ footer a{color:#93c5fd}
 <footer>
   小鸡AI早报 · 每日8点准时送达<br>
   看板（手机可直接打开，含语音）：<a href="https://chupiandazi.cn/briefing/">https://chupiandazi.cn/briefing/</a><br>
-  语音版约 4 分 20 秒 · 数据源：Google / Financial Times / Mooth / GitHub / Hacker News / 36氪 / arXiv / 财联社 / Kimi / River / SpaceX SI / NEEQ · 2027-01-01
+  语音版约 4 分 45 秒 · 数据源：GitHub / Hacker News / 36氪 / 量子位 / 财联社 / NDTV / arXiv / NEEQ · 2027-01-02
 </footer>
 
 </div>
